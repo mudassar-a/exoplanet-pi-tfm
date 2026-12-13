@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RadiusPFN Research &amp; Modal Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <span class="eyebrow">RadiusPFN Protocol v1.0 · Live Experiment &amp; Manuscript Tracker</span>
+        <h1 id="paper-title">Loading project title…</h1>
+      </div>
+      <div class="meta-pills">
+        <span class="pill" id="stage-pill">Stage: —</span>
+        <span class="pill pill-accent" id="budget-pill">Modal: $0.00 / $40.00</span>
+        <span class="pill" id="updated-pill">Synced: —</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- KPI Row -->
+    <section class="kpi-grid" aria-label="Key metrics">
+      <article class="kpi-card">
+        <div class="kpi-label">Stage Progress</div>
+        <div class="kpi-value" id="kpi-stages">—</div>
+        <div class="kpi-sub" id="kpi-next-step">Next: —</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">Modal Ceiling (USD 40)</div>
+        <div class="kpi-value" id="kpi-budget">$0.00 / $40.00</div>
+        <div class="kpi-sub" id="kpi-budget-sub">Active Cap $32 · Reserve $8</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">Primary Decision Margin</div>
+        <div class="kpi-value">&lt; -0.010 dex</div>
+        <div class="kpi-sub">F-PFN minus R-PFN on sealed H</div>
+      </article>
+      <article class="kpi-card">
+        <div class="kpi-label">Planned Runs &amp; Literature</div>
+        <div class="kpi-value" id="kpi-fits">— fits</div>
+        <div class="kpi-sub" id="kpi-novelty">E00 novelty records: —</div>
+      </article>
+    </section>
+
+    <!-- Manuscript Abstract & RQ Card -->
+    <section class="card grid-two">
+      <div>
+        <div class="section-head">
+          <h2>Core Research Question</h2>
+          <span class="badge" id="venue-badge">≤14 pages · Zero SI</span>
+        </div>
+        <blockquote class="rq-box" id="research-question">Loading…</blockquote>
+        <div class="section-head" style="margin-top: 1rem;">
+          <h2>Pending Human Gates</h2>
+          <span class="badge badge-warn" id="gates-count">3 checks</span>
+        </div>
+        <div id="gates-list" class="gates-list"></div>
+      </div>
+
+      <div>
+        <div class="section-head">
+          <h2>Current Working Abstract</h2>
+          <span class="badge" id="abstract-words">0 / 200 words</span>
+        </div>
+        <p class="abstract-text" id="current-abstract">Loading…</p>
+        <div class="export-strip">
+          <span>Google Sheets CSV Exports:</span>
+          <a href="google_sheets_summary.csv" download>summary.csv</a>
+          <a href="google_sheets_stages.csv" download>stages.csv</a>
+          <a href="../RadiusPFN/state/novelty.csv" download>novelty.csv</a>
+          <a href="tracker_data.json" target="_blank">tracker_data.json</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Navigation Tabs -->
+    <nav class="tabs" aria-label="Tracker sections">
+      <button class="tab active" data-tab="stages">E00–E13 Pipeline &amp; Fits</button>
+      <button class="tab" data-tab="novelty">E00 Novelty Matrix</button>
+      <button class="tab" data-tab="budget">Modal $40 &amp; Token Budget</button>
+      <button class="tab" data-tab="logs">Events, Dependencies &amp; Claims</button>
+    </nav>
+
+    <!-- Tab 1: Pipeline -->
+    <section class="card tab-panel active" id="tab-stages">
+      <div class="section-head">
+        <h2>Protocol Stage Pipeline (E00–E13)</h2>
+        <span class="muted">Deterministic caps from <code>RadiusPFN/registry/experiments.csv</code></span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Stage</th>
+              <th>Status</th>
+              <th>Operation</th>
+              <th>Deliverable</th>
+              <th>Gate Condition</th>
+              <th>CPU / T4 / L4 (min)</th>
+              <th>Cap / Spent (USD)</th>
+            </tr>
+          </thead>
+          <tbody id="stages-tbody"></tbody>
+        </table>
+      </div>
+      <h3 class="subhead">Planned Model Fits Summary (<code>registry/planned_fits.csv</code>)</h3>
+      <div id="fits-pills" class="fits-pills"></div>
+    </section>
+
+    <!-- Tab 2: E00 Novelty -->
+    <section class="card tab-panel" id="tab-novelty">
+      <div class="section-head">
+        <h2>Stage E00 Date-Aware Novelty &amp; Prior-Art Audit</h2>
+        <input type="search" id="novelty-filter" placeholder="Filter by author, metric, arXiv ID, overlap…" />
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Citation / ID</th>
+              <th>Date / Version</th>
+              <th>Sample &amp; Target</th>
+              <th>Features &amp; Split</th>
+              <th>Metric</th>
+              <th>Overlap &amp; Action</th>
+            </tr>
+          </thead>
+          <tbody id="novelty-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Tab 3: Modal Budget -->
+    <section class="card tab-panel" id="tab-budget">
+      <div class="section-head">
+        <h2>Modal USD 40 Credit Envelope Breakdown</h2>
+        <span class="muted">Strict USD 32 active cap ($24 stages + $8 shared) + USD 8 untouched reserve</span>
+      </div>
+      <div id="budget-bars" class="budget-bars"></div>
+      <h3 class="subhead">Model Token Budget (60,000 Ceiling · <code>registry/tokens.json</code>)</h3>
+      <div id="token-bars" class="budget-bars"></div>
+    </section>
+
+    <!-- Tab 4: Logs & Dependencies -->
+    <section class="card tab-panel" id="tab-logs">
+      <div class="section-head">
+        <h2>Dependencies &amp; Checkpoint Provenance</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Repository / Package</th>
+              <th>Version / Commit</th>
+              <th>Code License</th>
+              <th>Weight / Terms</th>
+              <th>Verified By</th>
+              <th>Notes</th>
+            </tr>
+          </thead>
+          <tbody id="deps-tbody"></tbody>
+        </table>
+      </div>
+
+      <h3 class="subhead">Immutable Attempt &amp; Stage Event Log (<code>state/events.csv</code>)</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>UTC</th>
+              <th>Stage</th>
+              <th>Child ID</th>
+              <th>Event</th>
+              <th>Reconciled USD</th>
+              <th>Reason / Summary</th>
+            </tr>
+          </thead>
+          <tbody id="events-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="tracker_data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,26 +1,19 @@
-# Project Instructions: Exoplanet Physics-Informed TFMs (Concept 1)
+# Project Instructions: RadiusPFN (Superseded Protocol v1.0)
 
-## Locked-In Paper Scope & Target
-- **Working Title**: *Physics-Informed Tabular Foundation Models for Exoplanet Mass–Radius Inference and JWST/Ariel Target Prioritization*
-- **Target Format**: Self-contained **12–14 page** Q1 manuscript (*MNRAS*, *AJ*, or *MLST*) with **minimal to no supplementary material**.
-- **Reference Docs**:
-  - Literature Matrix & Gaps: `LITERATURE_REVIEW_AND_RESEARCH_IDEAS.md`
-  - Licensed Toolstack & Boilerplates: `TOOLSTACK_AND_BOILERPLATES.md`
+> **Superseding Notice**: `RadiusPFN/` is the active, strict study design and controller specification (`RadiusPFN/AGENTS.md` and `RadiusPFN/Protocol.md`), replacing the earlier exploratory Concept 1 draft (`Zeng EOS synthetic rows` are **disallowed** under `RadiusPFN`). Read `RadiusPFN/AGENTS.md` and `RadiusPFN/Protocol.md` before any experiment, data access, or Modal invocation.
 
-## Core Research Questions (RQ1–RQ3)
-- **RQ1 (Representation & Regime Accuracy)**: Under strict host-star-grouped cross-validation and a prospective discovery-year holdout (pre-2022 -> 2022–2026), do pretrained TFMs (`TabPFN-2.5`, `TabICL`, `TabDPT`)—augmented with Buckingham-Pi dimensionless invariants ($R_p/R_*$, $a/R_*$, scaled insolation), power-law residual wrapping ($\Delta\log_{10} M_p$), and multi-fidelity Zeng et al. (2019) EOS curves (`source=0`)—outperform empirical power laws, *ApJ* `Forecaster`, *MNRAS* `SPRIGHT`, and Optuna-tuned classical/neural baselines (`LightGBM`, `CatBoost`, `RealMLP`) in full-sample accuracy and across $<1.6$, $1.6\text{–}4$, and $>4\,R_\oplus$, or does $1.6\text{–}4\,R_\oplus$ represent an irreducible observational floor?
-- **RQ2 (Class-Conditional Calibration & Missingness)**: Do native heteroscedastic TFM predictive distributions (alone and paired with radius-stratified Mondrian recalibration via `crepes`) eliminate the class-conditional coverage failure of split conformal ML ($78\%\text{–}94\%$ low-mass vs. $55\%\text{–}66\%$ giants at nominal $68\%$) and the small-planet under-coverage of *MNRAS* `SPRIGHT` (`PICP68 = 0.50`), while preserving accuracy and calibration under native missing host-star/orbital covariates and scarce few-shot sizes ($k = 8 \dots 256$)?
-- **RQ3 (OOD Physical Consistency & JWST/Ariel Target Triage)**: Across held-out host-star spectral types (M/K/FG), long-period frontiers ($P > 30$ d), and the $1.5\text{–}2.0\,R_\oplus$ radius valley, does multi-fidelity EOS context injection reduce unphysical bulk-density predictions (exceeding pure-Fe or below H/He bounds)—and how substantially does propagating calibrated $p(M_p \mid R_p, x)$ into $p(\text{TSM} \mid x)$ change Kempton et al. (2018) JWST/Ariel target prioritization relative to deterministic *ApJ* `Forecaster` plug-ins?
+## Locked Research Question (`RadiusPFN/Protocol.md`)
+> *Can orbital period and host-star properties improve forecasts of small-planet masses ($1 \le R < 4\,R_\oplus$) beyond radius alone, when every predictor must predate the first published mass?*
 
-## Statistical & Experimental Rigor Rules
-Read `.agents/skills/ml-analysis-rigor/SKILL.md` before designing splits or metrics:
-1. **No Multi-Planet System Leakage**: Always split using strict `GroupKFold` / `StratifiedGroupKFold` grouped by `hostname`, alongside a prospective temporal split (discovery year `<= 2021` vs. `>= 2022`).
-2. **Inference Discipline**: Report Holm-adjusted $p$-values and paired bootstrap 95% confidence intervals; explicitly distinguish reductions in epistemic/calibration error from the ~0.396 dex astrophysical compositional variance floor.
-3. **Fair Baselines**: Include Optuna-tuned GBDT/MLP baselines alongside default configurations, plus external calls to *ApJ* `Forecaster` and *MNRAS* `SPRIGHT`.
+- **Partitions**: Development `D` (first RV mass public $\le$ 2021-12-31), Sealed Primary Holdout `H` (transiting by 2021-12-31, first RV mass 2022-01-01 to 2026-12-13), External `X` (TESS–Keck Survey XX hosts), Discovery Stress `S` (2022–2026 discoveries).
+- **Primary Test**: Paired host-mean 99-quantile pinball loss (approximating CRPS in dex) on `H`: `F-PFN` minus `R-PFN` upper 95% bootstrap bound $< -0.010$ dex, plus Holm-adjusted paired tests (`F-PFN` vs. `F-CatBoost`, flux-hinge control, and `R-PFN` MAE) and sub-Neptune ($1.6 \le R < 4\,R_\oplus$) Kempton `TSM > 90` shortlist exercise.
+- **Target Output**: Self-contained $\le$ 14-page PDF (zero SI, Extended Data, or hidden appendices).
 
-## Modal Cloud Compute & Secrets Discipline
-Read `.agents/skills/modal-compute-discipline/SKILL.md` BEFORE any `modal` execution:
-1. **Smoke Test First**: Always run `modal run modal_smoketest.py` first on a fresh environment.
-2. **Approval Gate**: Present a filled Run Plan (entrypoint, container count, GPU/CPU type, estimated dollar cost, cached vs. new artifacts, verification & teardown plan) and obtain explicit user approval before launching any non-smoke Modal sweep.
-3. **Volume Caching**: Persist all datasets, shards, predictions, and summary artifacts to `modal.Volume("exoplanet-pi-tfm-vol")` with a `MANIFEST.txt`.
-4. **Secrets Safety**: Read `MODAL_TOKEN_ID` / `MODAL_TOKEN_SECRET` / `HF_TOKEN` from environment variables or Modal Secrets only. Never print, echo, log, or commit credentials.
+## Hard Scientific & Safety Gates
+1. **No Synthetic/Example Observations**: Strictly no generated EOS rows, fake labels, or mock datasets anywhere in science, pipelines, or demos.
+2. **Stage Progression (`E00`–`E13`)**: Execute in strict order (`python RadiusPFN/src/plan.py stage EXX`). Complete `E00–E02` locally before any cloud run.
+3. **Human Gates**:
+   - Explicit human sign-off required for default `TabPFN-2.5` synthetic pretraining before `E03`/`E05`.
+   - Custodian-only access to sealed `H`/`X` RV outcomes until `E11`.
+4. **Modal `$40` Envelope**: User authorized up to **USD 40** (`$24` stage caps + `$8` shared overhead + `$8` untouched reserve). Follow `RadiusPFN/templates/run_plan.md` + `.agents/skills/modal-compute-discipline/SKILL.md`: verify pinned `modal_smoketest.py`, gross cap $\le \$32$, single container sequentially, and log every attempt in `RadiusPFN/state/events.csv`.
+5. **Live Progress Tracker**: Always run `python RadiusPFN/src/sync_tracker.py` after updating `RadiusPFN/state/` so `tracker/index.html` and Google-Sheets CSVs stay current.

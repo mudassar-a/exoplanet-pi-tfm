@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "stage": "E00",
+  "status": "E00_DONE_WAITING_GATES",
+  "authority": "PROTOCOL_E00_LOCAL_ONLY",
+  "attempts": 0,
+  "actual_usd": 0.0,
+  "modal_authorized_usd": 40.0,
+  "credits_verified": false,
+  "label_access": "DENIED",
+  "tabpfn_pretraining_decision": "PENDING_HUMAN_DECISION",
+  "token_usage": {
+    "literature": 6500,
+    "data_audit": 0,
+    "code_review": 2500,
+    "monitoring": 500,
+    "evidence_review": 0,
+    "manuscript": 0
+  },
+  "holdout_opened": false,
+  "last_verified_hash": null,
+  "next_step": "Human sign-off on TabPFN-2.5 synthetic pretraining + Custodian TAP query (E01)",
+  "stop_reason": "Awaiting explicit human decision on TabPFN-2.5 synthetic pretraining and E01 custodian authorization"
+}

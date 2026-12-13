@@ -1,0 +1,15 @@
+id,status,pages,operation,deliverable,gate,cpu_minutes,t4_minutes,l4_minutes,cap_usd,actual_usd,event_count
+E00,E00_DONE_WAITING_GATES,1 2 14,resolve prior work and provenance,novelty.csv,signed distinct question and upstream decision,0,0,0,0,0.0,2
+E01,PENDING,3 4,verify measurements dates and aliases,predictors and private outcomes,custodian provenance signoff,0,0,0,0,0.0,0
+E02,PENDING,3 4 5,apply precedence and eligibility,flow.csv,all initial floors plus review,0,0,0,0,0.0,0
+E03,PENDING,6 11 12 14,first smoke then real D quantile API check,smoke manifest and D checks,imports CUDA volume numerical checks,0,5,15,1,0.0,0
+E04,PENDING,6 7 8,fit analytic controls and cross-fit residuals,controls.parquet,all host folds identical,120,0,0,1,0.0,0
+E05,PENDING,5 6 7,PFN R versus F grouped and temporal,dev_pfn.parquet,complete paired forecasts,0,0,180,4,0.0,0
+E06,PENDING,5 8,precision and utility screen,precision.json,minimum H and effect and fold directions,0,0,0,0,0.0,0
+E07,PENDING,6 7,run CatBoost LightGBM RealMLP and reference wrappers,comparison.parquet,all required comparisons and failures recorded,720,0,180,7,0.0,0
+E08,PENDING,6 7 8,PFN P host and direct F plus checks,ablation.parquet,attribution and data checks,120,0,180,4,0.0,0
+E09,PENDING,3 6 7 8,final searches fits and blind forecasts,blind_manifest.json,hash all outputs before labels,360,0,240,6,0.0,0
+E10,PENDING,9,freeze full-list ranks and subset rule,ranking.csv,rules and hashes locked,0,0,0,0,0.0,0
+E11,PENDING,8 9,custodian issues one complete score report,all_results.json,complete all contrasts and diagnostics,0,0,0,0,0.0,0
+E12,PENDING,8 9 11,recompute independently without refitting,verification.md,integrity and positive primary,180,0,0,1,0.0,0
+E13,PENDING,13 14,positive draft decision or close file,decision.md,14 total pages and no supplement,0,0,0,0,0.0,0

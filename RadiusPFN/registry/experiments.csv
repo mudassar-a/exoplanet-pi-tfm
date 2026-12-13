@@ -1,0 +1,15 @@
+id,pages,inputs,operation,deliverable,gate,cpu_minutes,t4_minutes,l4_minutes,usd
+E00,1 2 14,protocol and primary papers,resolve prior work and provenance,novelty.csv,signed distinct question and upstream decision,0,0,0,0
+E01,3 4,archive PS and historical references,verify measurements dates and aliases,predictors and private outcomes,custodian provenance signoff,0,0,0,0
+E02,3 4 5,masked metadata and counts,apply precedence and eligibility,flow.csv,all initial floors plus review,0,0,0,0
+E03,6 11 12 14,locked environment and approved D,first smoke then real D quantile API check,smoke manifest and D checks,imports CUDA volume numerical checks,0,5,15,1
+E04,6 7 8,D and grouped folds,fit analytic controls and cross-fit residuals,controls.parquet,all host folds identical,120,0,0,1
+E05,5 6 7,D and folds,PFN R versus F grouped and temporal,dev_pfn.parquet,complete paired forecasts,0,0,180,4
+E06,5 8,development results and masked counts,precision and utility screen,precision.json,minimum H and effect and fold directions,0,0,0,0
+E07,6 7,development only,run CatBoost LightGBM RealMLP and reference wrappers,comparison.parquet,all required comparisons and failures recorded,720,0,180,7
+E08,6 7 8,development only,PFN P host and direct F plus checks,ablation.parquet,attribution and data checks,120,0,180,4
+E09,3 6 7 8,locked D and unlabeled H X S,final searches fits and blind forecasts,blind_manifest.json,hash all outputs before labels,360,0,240,6
+E10,9,blind forecasts and historical nonmass fields,freeze full-list ranks and subset rule,ranking.csv,rules and hashes locked,0,0,0,0
+E11,8 9,private labels and locked forecasts,custodian issues one complete score report,all_results.json,complete all contrasts and diagnostics,0,0,0,0
+E12,8 9 11,immutable released results,recompute independently without refitting,verification.md,integrity and positive primary,180,0,0,1
+E13,13 14,signed human review,positive draft decision or close file,decision.md,14 total pages and no supplement,0,0,0,0

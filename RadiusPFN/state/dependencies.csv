@@ -1,0 +1,11 @@
+repository,commit,release,wheel_sha,license,weight_sha,weight_terms,verified_by,api_check,notes
+PriorLabs/TabPFN (Prior-Labs/tabpfn_2_5),PENDING_PIN_AT_E03,PENDING_PIN,PENDING_WHEEL_SHA,Apache-2.0 (code),PENDING_CHECKPOINT_SHA,TABPFN-2.5 License v1.1 (non-commercial research),Agent E00 audit,Requires real-D check at E03,Default tabpfn-v2.5-regressor-v2.5_default.ckpt has synthetic pretraining; HUMAN SIGN-OFF REQUIRED
+catboost/catboost,PENDING_PIN_AT_E03,PENDING_PIN,PENDING_WHEEL_SHA,Apache-2.0,N/A,N/A,Agent E00 audit,Check MultiQuantile CPU at E03,CPU MultiQuantile:alpha= grid
+microsoft/LightGBM,PENDING_PIN_AT_E03,PENDING_PIN,PENDING_WHEEL_SHA,MIT,N/A,N/A,Agent E00 audit,Check LGBMRegressor at E03,Point diagnostic only (F)
+dholzmueller/pytabkit,PENDING_PIN_AT_E03,PENDING_PIN,PENDING_WHEEL_SHA,MIT / Apache-2.0,N/A,N/A,Agent E00 audit,Check RealMLP_TD regression at E03,Point diagnostic only (F)
+optuna/optuna,PENDING_PIN_AT_E03,PENDING_PIN,PENDING_WHEEL_SHA,MIT,N/A,N/A,Agent E00 audit,Seeded RandomSampler n_jobs=1,8 trials + default; no pruning
+chenjj2/forecaster,PENDING_PIN_AT_E03,PENDING_PIN,PENDING_WHEEL_SHA,MIT,N/A,N/A,Agent E00 audit,mr_forecast.Rstat2M on E07,External reference only; record overlap
+hpparvi/spright,PENDING_PIN_AT_E03,PENDING_PIN,PENDING_WHEEL_SHA,GPL-3.0,N/A,N/A,Agent E00 audit,RMRelation.predict_mass on E07,Unmodified pip import only; no vendoring
+astropy/astroquery,PENDING_PIN_AT_E03,PENDING_PIN,PENDING_WHEEL_SHA,BSD-3-Clause,N/A,N/A,Agent E00 audit,Custodian TAP at E01,archive.adql TAP query
+scikit-learn/scikit-learn,PENDING_PIN_AT_E03,PENDING_PIN,PENDING_WHEEL_SHA,BSD-3-Clause,N/A,N/A,Agent E00 audit,StratifiedGroupKFold at E04,Host-grouped outer/inner folds
+scipy/scipy & statsmodels,PENDING_PIN_AT_E03,PENDING_PIN,PENDING_WHEEL_SHA,BSD-3-Clause,N/A,N/A,Agent E00 audit,ttest_rel + Holm + PCG64 at E11,3 prespecified secondary contrasts

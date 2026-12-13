@@ -1,0 +1,1 @@
+utc,stage,parent_job,child_id,attempt,event,code_sha,image_sha,checkpoint_sha,source_sha,split_sha,model,feature,fold,trial,seed,param_sha,cache_key,role,approved_by,billing_id,profile,seconds,reserved_usd,reconciled_usd,input_tokens,output_tokens,other_tokens,artifacts_sha,metrics_path,reason,prior_event_sha

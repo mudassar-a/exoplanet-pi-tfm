@@ -1,0 +1,7 @@
+SELECT pl_name, hostname, default_flag, pl_refname, disc_year, disc_pubdate,
+       tran_flag, rv_flag, ttv_flag, pl_orbper, pl_rade, pl_radeerr1,
+       pl_radeerr2, pl_radelim, pl_masse, pl_masseerr1, pl_masseerr2,
+       pl_masselim, pl_bmassprov, st_mass, st_rad, st_teff, sy_jmag
+FROM ps
+WHERE tran_flag = 1
+ORDER BY hostname, pl_name

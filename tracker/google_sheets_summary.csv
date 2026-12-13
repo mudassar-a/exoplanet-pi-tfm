@@ -1,0 +1,17 @@
+field,value
+project,RadiusPFN
+working_title,Forecasting Small-Planet Masses Before Radial-Velocity Confirmation Using Orbital Period and Host-Star Properties
+primary_question,"Can orbital period and host-star properties improve forecasts of small-planet masses (1 <= R < 4 R_Earth) beyond radius alone, when every predictor must predate the first published mass?"
+current_abstract,"Mass forecasts for small transiting exoplanets guide radial-velocity follow-up and atmospheric target selection, yet most empirical mass-radius relations rely on present-day planet catalogs and omit pre-mass temporal ordering. Here we evaluate whether pre-discovery orbital period and host-star properties improve probabilistic forecasts of small-planet masses (1 <= R_p < 4 R_Earth) beyond transit radius alone when every predictor strictly predates the first published radial-velocity mass measurement. Partitioning confirmed NASA Exoplanet Archive systems at 31 December 2021 into a host-grouped development cohort (D) and a temporally sealed 2022-2026 radial-velocity holdout (H), alongside an independent TESS-Keck Survey validation sample (X), we compare a frozen Prior-Data Fitted Network (TabPFN-2.5) wrapped around training-fold power-law residuals against tuned quantile gradient boosting (CatBoost MultiQuantile), radius-plus-flux analytic controls, and published empirical relations (Forecaster, SPRIGHT). Primary inference evaluates host-mean 99-quantile pinball loss in log10(M_p/M_Earth) with a prespecified -0.010 dex superiority margin and tests whether calibrated predictive mass distributions improve sub-Neptune (1.6 <= R_p < 4 R_Earth) Kempton TSM > 90 prioritization prior to mass confirmation."
+abstract_words,166 / 200
+target_venues,"Nature Astronomy (Analysis stretch) / ApJ / AJ (<=14 pages, 0 SI)"
+active_stage,E00
+stage_status,E00_DONE_WAITING_GATES
+completed_stages,0 / 14
+modal_authorized_usd,40.0
+modal_actual_usd,0.0
+modal_remaining_usd,40.0
+total_planned_fits,776
+novelty_papers_audited,13
+next_step,Human sign-off on TabPFN-2.5 synthetic pretraining + Custodian TAP query (E01)
+updated_utc,2026-12-13T14:45:36.223713+00:00

@@ -1,0 +1,2 @@
+utc,tool,version,stage,purpose,material_influence,verification_source,human_reviewer,decision,disclosure
+2026-12-13T11:52:00Z,Antigravity Agent,RadiusPFN-1.0,E00,"Protocol integration, E00 novelty audit, dependency license check, live HTML/CSV tracker build",Drafted novelty.csv/dependencies.csv/claim_map.csv and tracker dashboard; zero synthetic observations generated,"RadiusPFN/src/plan.py check; arXiv metadata & downloaded PDFs",Pending Mudassar,AWAITING_SIGNOFF,"AI assistant audited literature/metadata and scaffolded deterministic tracker under RadiusPFN Protocol v1.0"
