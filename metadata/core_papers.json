@@ -1,0 +1,502 @@
+﻿{
+  "status": "success",
+  "results_count": 24,
+  "papers": [
+    {
+      "id": "2411.04750v1",
+      "title": "SpectraFM: Tuning into Stellar Foundation Models",
+      "pdf_url": "https://arxiv.org/pdf/2411.04750v1",
+      "summary": "Machine learning models in astrophysics are often limited in scope and cannot adapt to data from new instruments or tasks. We introduce SpectraFM, a Transformer-based foundation model architecture that can be pre-trained on stellar spectra from any wavelength range and instrument. SpectraFM excels in generalization by combining flexibility with knowledge transfer from pre-training, allowing it to outperform traditional machine learning methods, especially in scenarios with limited training data. Our model is pre-trained on approximately 90k examples of synthetic spectra to predict the chemical abundances (Fe, Mg, O), temperature, and specific gravity of stars. We then fine-tune the model on real spectra to adapt it to observational data before fine-tuning it further on a restricted 100-star training set in a different wavelength range to predict iron abundance. Despite a small iron-rich training set of real spectra, transfer learning from the synthetic spectra pre-training enables the model to perform well on iron-poor stars. In contrast, a neural network trained from scratch fails at this task. We investigate the Transformer attention mechanism and find that the wavelengths receiving attention carry physical information about chemical composition. By leveraging the knowledge from pre-training and its ability to handle non-spectra inputs, SpectraFM reduces the need for large training datasets and enables cross-instrument and cross-domain research. Its adaptability makes it well-suited for tackling emerging challenges in astrophysics, like extracting insights from multi-modal datasets.",
+      "published": "2024-11-07T14:35:32Z",
+      "comment": "Accepted at the NeurIPS 2024 Workshop on Foundation Models for Science",
+      "primary_category": "astro-ph.IM",
+      "authors": [
+        "Nolan Koblischke",
+        "Jo Bovy"
+      ]
+    },
+    {
+      "id": "2504.20290v1",
+      "title": "FALCO: a Foundation model of Astronomical Light Curves for time dOmain astronomy",
+      "pdf_url": "https://arxiv.org/pdf/2504.20290v1",
+      "summary": "Time-domain surveys have advanced astronomical research by revealing diverse variable phenomena, from stellar flares to transient events. The scale and complexity of survey data, along with the demand for rapid classification, present significant challenges for analysis. While machine learning offers solutions, most existing models are tailored to single tasks, struggle to generalize, and depend heavily on large, accurately labeled datasets. We introduce FALCO, a foundation model for astronomical light curve analysis in time-domain astronomy. This work presents the initial version of FALCO trained via self-supervised learning on unlabeled Kepler light curves using a Transformer-based architecture. The model has been evaluated on three distinct tasks and demonstrates strong generalization: achieving 95 percent accuracy in stellar variability classification across eight classes, an overall RMSE of 0.1305 dex in surface gravity estimation (notably improved to below 0.08 dex when log g is less than 1, and approximately 0.02 dex near log g equals 3), and 87 percent precision in flare identification. These results highlight the model's versatility and ability to learn generalizable representations from light curves, enabling straightforward adaptation to diverse tasks. We further analyze the impact of model scaling and sequence length, finding performance improves with larger models and longer input sequences. We also apply FALCO to derive surface gravity (log g) measurements for 179,732 Kepler stars from their light curves.",
+      "published": "2025-04-28T22:16:38Z",
+      "primary_category": "astro-ph.IM",
+      "journal_ref": "AJ 171 10 (2026)",
+      "doi": "10.3847/1538-3881/ae1467",
+      "authors": [
+        "Xiaoxiong Zuo",
+        "Yihan Tao",
+        "Yang Huang",
+        "Zhixuan Kang",
+        "Huaxi Chen",
+        "Chenzhou Cui",
+        "Jiashu Pan",
+        "Xiao Kong",
+        "Xiaoyu Tang",
+        "Henggeng Han",
+        "Haiyang Mu",
+        "Yunfei Xu",
+        "Dongwei Fan",
+        "Guirong Xue",
+        "Ali Luo",
+        "Jifeng Liu"
+      ]
+    },
+    {
+      "id": "2502.02176v1",
+      "title": "MAISTEP -- a new grid-based machine learning tool for inferring stellar parameters I. Ages of giant-planet host stars",
+      "pdf_url": "https://arxiv.org/pdf/2502.02176v1",
+      "summary": "Our understanding of exoplanet demographics partly depends on their corresponding host star parameters. With the majority of exoplanet-host stars having only atmospheric constraints available, robust inference of their parameters is susceptible to the approach used. The goal of this work is to develop a grid-based machine learning tool capable of determining the stellar radius, mass, and age using only atmospheric constraints and to analyse the age distribution of stars hosting giant planets. Our machine learning approach involves combining four tree-based machine learning algorithms (Random Forest, Extra Trees, Extreme Gradient Boosting, and CatBoost) trained on a grid of stellar models to infer stellar radius, mass, and age using Teff, [Fe/H], and luminosities. We perform a detailed statistical analysis to compare the inferences of our tool with those based on seismic data from the APOKASC and LEGACY samples. Finally, we apply our tool to determine the ages of stars hosting giant planets. Comparing the stellar parameter inferences from our machine learning tool with those from the APOKASC and LEGACY, we find a bias (and a scatter) of -0.5\\% (5\\%) and -0.2\\% (2\\%) in radius, 6\\% (5\\%) per cent and -2\\% (3\\%) in mass, and -9\\% (16\\%) and 7\\% (23\\%) in age, respectively. Therefore, our machine learning predictions are commensurate with seismic inferences. When applying our model to a sample of stars hosting Jupiter-mass planets, we find the average age estimates for the hosts of Hot Jupiters, Warm Jupiters, and Cold Jupiters to be 1.98, 2.98, and 3.51 Gyr, respectively. These statistical ages of the host stars confirm previous predictions - based on stellar model ages for a relatively small number of hosts, as well as on the average age-velocity dispersion relation - that stars hosting Hot Jupiters are statistically younger than those hosting Warm and Cold Jupiters.",
+      "published": "2025-02-04T09:48:16Z",
+      "comment": "12 pages, 10 figures, Accepted for publication in Astronomy & Astrophysics Journal",
+      "primary_category": "astro-ph.SR",
+      "journal_ref": "A&A 695, A57 (2025)",
+      "doi": "10.1051/0004-6361/202453268",
+      "authors": [
+        "Juma Kamulali",
+        "Benard Nsamba",
+        "Vardan Adibekyan",
+        "Achim Weiss",
+        "Tiago L. Campante",
+        "Nuno C. Santos"
+      ]
+    },
+    {
+      "id": "2301.07143v3",
+      "title": "Revisiting mass-radius relationships for exoplanet populations: a machine learning insight",
+      "pdf_url": "https://arxiv.org/pdf/2301.07143v3",
+      "summary": "The growing number of exoplanet discoveries and advances in machine learning techniques have opened new avenues for exploring and understanding the characteristics of worlds beyond our Solar System. In this study, we employ efficient machine learning approaches to analyze a dataset comprising 762 confirmed exoplanets and eight Solar System planets, aiming to characterize their fundamental quantities. By applying different unsupervised clustering algorithms, we classify the data into two main classes: 'small' and 'giant' planets, with cut-off values at $R_{p}=8.13R_{\\oplus}$ and $M_{p}=52.48M_{\\oplus}$. This classification reveals an intriguing distinction: giant planets have lower densities, suggesting higher H-He mass fractions, while small planets are denser, composed mainly of heavier elements. We apply various regression models to uncover correlations between physical parameters and their predictive power for exoplanet radius. Our analysis highlights that planetary mass, orbital period, and stellar mass play crucial roles in predicting exoplanet radius. Among the models evaluated, the Support Vector Regression consistently outperforms others, demonstrating its promise for obtaining accurate planetary radius estimates. Furthermore, we derive parametric equations using the M5P and Markov Chain Monte Carlo methods. Notably, our study reveals a noteworthy result: small planets exhibit a positive linear mass-radius relation, aligning with previous findings. Conversely, for giant planets, we observe a strong correlation between planetary radius and the mass of their host stars, which might provide intriguing insights into the relationship between giant planet formation and stellar characteristics.",
+      "published": "2023-01-17T19:15:06Z",
+      "comment": "Accepted for publication in MNRAS. 17 pages, 18 figures",
+      "primary_category": "astro-ph.EP",
+      "authors": [
+        "Mahdiyar Mousavi-Sadr",
+        "Davood M. Jassur",
+        "Ghassem Gozaliasl"
+      ]
+    },
+    {
+      "id": "1603.08614v2",
+      "title": "Probabilistic Forecasting of the Masses and Radii of Other Worlds",
+      "pdf_url": "https://arxiv.org/pdf/1603.08614v2",
+      "summary": "Mass and radius are two of the most fundamental properties of an astronomical object. Increasingly, new planet discoveries are being announced with a measurement of one of these terms, but not both. This has led to a growing need to forecast the missing quantity using the other, especially when predicting the detectability of certain follow-up observations. We present am unbiased forecasting model built upon a probabilistic mass-radius relation conditioned on a sample of 316 well-constrained objects. Our publicly available code, Forecaster, accounts for observational errors, hyper-parameter uncertainties and the intrinsic dispersions observed in the calibration sample. By conditioning our model upon a sample spanning dwarf planets to late-type stars, Forecaster can predict the mass (or radius) from the radius (or mass) for objects covering nine orders-of-magnitude in mass. Classification is naturally performed by our model, which uses four classes we label as Terran worlds, Neptunian worlds, Jovian worlds and stars. Our classification identifies dwarf planets as merely low-mass Terrans (like the Earth), and brown dwarfs as merely high-mass Jovians (like Jupiter). We detect a transition in the mass-radius relation at $2.0_{-0.6}^{+0.7} M_\\oplus$, which we associate with the divide between solid, Terran worlds and Neptunian worlds. This independent analysis adds further weight to the emerging consensus that rocky Super-Earths represent a narrower region of parameter space than originally thought. Effectively, then, the Earth is the Super-Earth we have been looking for.",
+      "published": "2016-03-29T02:08:39Z",
+      "comment": "Accepted in ApJ. New robustness test added, results unchanged. Forecaster code is available at https://github.com/chenjj2/forecaster",
+      "primary_category": "astro-ph.EP",
+      "doi": "10.3847/1538-4357/834/1/17",
+      "authors": [
+        "Jingjing Chen",
+        "David M. Kipping"
+      ]
+    },
+    {
+      "id": "2410.18164v3",
+      "title": "TabDPT: Scaling Tabular Foundation Models on Real Data",
+      "pdf_url": "https://arxiv.org/pdf/2410.18164v3",
+      "summary": "Tabular data is one of the most ubiquitous sources of information worldwide, spanning a wide variety of domains. This inherent heterogeneity has slowed the development of Tabular Foundation Models (TFMs) capable of fast generalization to unseen datasets. In-Context Learning (ICL) has recently emerged as a promising solution for TFMs, enabling dynamic adaptation to new tasks without additional tuning. While many studies have attempted to re-purpose large language models for tabular ICL, they have had limited success, so recent works have focused on developing tabular-specific foundation models. In this work, we propose an approach to combine ICL-based retrieval with self supervised learning to train tabular foundation models. We also investigate the utility of real vs. synthetic data for model pre-training, and show that real data can contain useful signal not easily captured in synthetic training. Specifically, we show that incorporating real data during the pre-training phase can lead to significantly faster training and better downstream generalization to unseen data. Our resulting model, TabDPT, achieves strong performance on both regression (CTR23) and classification (CC18) benchmarks. Importantly, we also demonstrate that with our pre-training procedure, scaling both model and data size leads to consistent performance improvements that follow power laws. This echoes scaling laws in LLMs and other foundation models, and suggests that large-scale TFMs can be achievable. We open-source our full pipeline: inference code including trained model weights can be found at github.com/layer6ai-labs/TabDPT-inference, and the training code to reproduce experiments can be found at github.com/layer6ai-labs/TabDPT-training.",
+      "published": "2024-10-23T18:00:00Z",
+      "comment": "Inference repo: github.com/layer6ai-labs/TabDPT-inference; Training repo: github.com/layer6ai-labs/TabDPT-training",
+      "primary_category": "cs.LG",
+      "journal_ref": "NeurIPS 2025 Proceedings",
+      "authors": [
+        "Junwei Ma",
+        "Valentin Thomas",
+        "Rasa Hosseinzadeh",
+        "Alex Labach",
+        "Hamidreza Kamkari",
+        "Jesse C. Cresswell",
+        "Keyvan Golestan",
+        "Guangwei Yu",
+        "Anthony L. Caterini",
+        "Maksims Volkovs"
+      ]
+    },
+    {
+      "id": "2511.08667v2",
+      "title": "TabPFN-2.5: Advancing the State of the Art in Tabular Foundation Models",
+      "pdf_url": "https://arxiv.org/pdf/2511.08667v2",
+      "summary": "The first tabular foundation model, TabPFN, and its successor TabPFNv2 have impacted tabular AI substantially, with dozens of methods building on it and hundreds of applications across different use cases. This report introduces TabPFN-2.5, the next generation of our tabular foundation model, built for datasets with up to 50,000 data points and 2,000 features, a 20x increase in data cells compared to TabPFNv2. TabPFN-2.5 is now the leading method for the industry standard benchmark TabArena (which contains datasets with up to 100,000 training data points), substantially outperforming tuned tree-based models and matching the accuracy of AutoGluon 1.4, a complex four-hour tuned ensemble that even includes the previous TabPFNv2. Remarkably, default TabPFN-2.5 has a 100% win rate against default XGBoost on small to medium-sized classification datasets (<=10,000 data points, 500 features) and a 87% win rate on larger datasets up to 100K samples and 2K features (85% for regression). For production use cases, we introduce a new distillation engine that converts TabPFN-2.5 into a compact MLP or tree ensemble, preserving most of its accuracy while delivering orders-of-magnitude lower latency and plug-and-play deployment. This new release will immediately strengthen the performance of the many applications and methods already built on the TabPFN ecosystem.",
+      "published": "2025-11-11T18:57:15Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "L\u00e9o Grinsztajn",
+        "Klemens Fl\u00f6ge",
+        "Oscar Key",
+        "Felix Birkel",
+        "Philipp Jund",
+        "Brendan Roof",
+        "Benjamin J\u00e4ger",
+        "Dominik Safaric",
+        "Simone Alessi",
+        "Adrian Hayler",
+        "Mihir Manium",
+        "Rosen Yu",
+        "Felix Jablonski",
+        "Shi Bin Hoo",
+        "Anurag Garg",
+        "Jake Robertson",
+        "Magnus B\u00fchler",
+        "Vladyslav Moroshan",
+        "Lennart Purucker",
+        "Clara Cornu",
+        "Lilly Charlotte Wehrhahn",
+        "Alessandro Bonetto",
+        "Bernhard Sch\u00f6lkopf",
+        "Sauraj Gambhir",
+        "Noah Hollmann",
+        "Frank Hutter"
+      ]
+    },
+    {
+      "id": "2610.39332v1",
+      "title": "Tabular Foundation Models Dramatically Outperform Bespoke Photometric Redshift Estimators",
+      "pdf_url": "https://arxiv.org/pdf/2610.39332v1",
+      "summary": "Estimating galaxy redshifts (a proxy for distance) from imaging data alone, also known as photometric redshifts (photo-$z$'s), is essential for studies of extragalactic astrophysics and cosmology. However, data-driven estimators rely on spectroscopic training datasets, which are scarce and systematically biased toward bright and easily observed galaxies. In this work, we show that tabular foundation models (TFMs), whose synthetic pretraining amounts to a learned prior over regression problems, can outperform bespoke estimators using only in-context learning. Evaluating on a widely used benchmark dataset, we find that TFMs predicting full probability distributions in a single forward pass systematically outperform bespoke estimators across both representative and biased training data regimes, matching or exceeding baselines trained on over $40{,}000$ galaxies with just $1{,}000$ training context examples. We also show that the TFM advantage is largest when little to no calibration data are available, and that it persists even when the bespoke baselines are supplemented with up to $10{,}000$ representative calibration spectra. This shows that TFMs offer a sample-efficient framework for upcoming imaging-only astronomical surveys, where observational selection bias can be mitigated simply by including a small representative calibration sample in context.",
+      "published": "2026-10-29T04:27:04Z",
+      "comment": "Accepted for 9th Workshop on Machine Learning and the Physical Sciences (ML4PS 2026)",
+      "primary_category": "astro-ph.IM",
+      "authors": [
+        "Biprateep Dey",
+        "Joshua S. Speagle"
+      ]
+    },
+    {
+      "id": "2310.03024v2",
+      "title": "AstroCLIP: A Cross-Modal Foundation Model for Galaxies",
+      "pdf_url": "https://arxiv.org/pdf/2310.03024v2",
+      "summary": "We present AstroCLIP, a single, versatile model that can embed both galaxy images and spectra into a shared, physically meaningful latent space. These embeddings can then be used - without any model fine-tuning - for a variety of downstream tasks including (1) accurate in-modality and cross-modality semantic similarity search, (2) photometric redshift estimation, (3) galaxy property estimation from both images and spectra, and (4) morphology classification. Our approach to implementing AstroCLIP consists of two parts. First, we embed galaxy images and spectra separately by pretraining separate transformer-based image and spectrum encoders in self-supervised settings. We then align the encoders using a contrastive loss. We apply our method to spectra from the Dark Energy Spectroscopic Instrument and images from its corresponding Legacy Imaging Survey. Overall, we find remarkable performance on all downstream tasks, even relative to supervised baselines. For example, for a task like photometric redshift prediction, we find similar performance to a specifically-trained ResNet18, and for additional tasks like physical property estimation (stellar mass, age, metallicity, and sSFR), we beat this supervised baseline by 19\\% in terms of $R^2$. We also compare our results to a state-of-the-art self-supervised single-modal model for galaxy images, and find that our approach outperforms this benchmark by roughly a factor of two on photometric redshift estimation and physical property prediction in terms of $R^2$, while remaining roughly in-line in terms of morphology classification. Ultimately, our approach represents the first cross-modal self-supervised model for galaxies, and the first self-supervised transformer-based architectures for galaxy images and spectra.",
+      "published": "2023-10-04T17:59:38Z",
+      "comment": "18 pages, accepted in Monthly Notices of the Royal Astronomical Society, Presented at the NeurIPS 2023 AI4Science Workshop",
+      "primary_category": "astro-ph.IM",
+      "doi": "10.1093/mnras/stae1450",
+      "authors": [
+        "Liam Parker",
+        "Francois Lanusse",
+        "Siavash Golkar",
+        "Leopoldo Sarra",
+        "Miles Cranmer",
+        "Alberto Bietti",
+        "Michael Eickenberg",
+        "Geraud Krawezik",
+        "Michael McCabe",
+        "Ruben Ohana",
+        "Mariel Pettee",
+        "Bruno Regaldo-Saint Blancard",
+        "Tiberiu Tesileanu",
+        "Kyunghyun Cho",
+        "Shirley Ho"
+      ]
+    },
+    {
+      "id": "2410.21477v1",
+      "title": "Flow Matching for Atmospheric Retrieval of Exoplanets: Where Reliability meets Adaptive Noise Levels",
+      "pdf_url": "https://arxiv.org/pdf/2410.21477v1",
+      "summary": "Inferring atmospheric properties of exoplanets from observed spectra is key to understanding their formation, evolution, and habitability. Since traditional Bayesian approaches to atmospheric retrieval (e.g., nested sampling) are computationally expensive, a growing number of machine learning (ML) methods such as neural posterior estimation (NPE) have been proposed. We seek to make ML-based atmospheric retrieval (1) more reliable and accurate with verified results, and (2) more flexible with respect to the underlying neural networks and the choice of the assumed noise models. First, we adopt flow matching posterior estimation (FMPE) as a new ML approach to atmospheric retrieval. FMPE maintains many advantages of NPE, but provides greater architectural flexibility and scalability. Second, we use importance sampling (IS) to verify and correct ML results, and to compute an estimate of the Bayesian evidence. Third, we condition our ML models on the assumed noise level of a spectrum (i.e., error bars), thus making them adaptable to different noise models. Both our noise level-conditional FMPE and NPE models perform on par with nested sampling across a range of noise levels when tested on simulated data. FMPE trains about 3 times faster than NPE and yields higher IS efficiencies. IS successfully corrects inaccurate ML results, identifies model failures via low efficiencies, and provides accurate estimates of the Bayesian evidence. FMPE is a powerful alternative to NPE for fast, amortized, and parallelizable atmospheric retrieval. IS can verify results, thus helping to build confidence in ML-based approaches, while also facilitating model comparison via the evidence ratio. Noise level conditioning allows design studies for future instruments to be scaled up, for example, in terms of the range of signal-to-noise ratios.",
+      "published": "2024-10-28T19:28:07Z",
+      "comment": "Accepted for publication in Astronomy & Astrophysics",
+      "primary_category": "astro-ph.IM",
+      "journal_ref": "A&A 693, A42 (2025)",
+      "doi": "10.1051/0004-6361/202451861",
+      "authors": [
+        "Timothy D. Gebhard",
+        "Jonas Wildberger",
+        "Maximilian Dax",
+        "Annalena Kofler",
+        "Daniel Angerhausen",
+        "Sascha P. Quanz",
+        "Bernhard Sch\u00f6lkopf"
+      ]
+    },
+    {
+      "id": "2406.04311v3",
+      "title": "From super-Earths to sub-Neptunes: Observational constraints and connections to theoretical models",
+      "pdf_url": "https://arxiv.org/pdf/2406.04311v3",
+      "summary": "We have updated the PlanetS catalog of transiting planets with precise and robust mass and radius measurements and use this catalog to explore mass-radius (M-R) diagrams. On the one hand, we propose new M-R relationships to separate exoplanets into three populations. On the other hand, we explore the transition in radius and density between super-Earths and sub-Neptunes around M-dwarfs and compare them with those orbiting K- and FG-dwarfs. Using Kernel density estimation method with a re-sampling technique, we estimated the normalized density and radius distributions, revealing connections between observations and theories on composition, internal structure, formation, and evolution of these exoplanets orbiting different spectral types. The 30% increase in the number of well-characterized exoplanets orbiting M-dwarfs compared with previous studies shows us that there is no clear gap in either composition or radius between super-Earths and sub-Neptunes. The \"water-worlds\" around M-dwarfs cannot correspond to a distinct population, their bulk density and equilibrium temperature can be interpreted by several different internal structures and compositions. The continuity in the fraction of volatiles in these planets suggests a formation scenario involving planetesimal or hybrid pebble-planetesimal accretion. We find that the transition between super-Earths and sub-Neptunes appears to happen at different masses (and radii) depending on the spectral type of the star. The maximum mass of super-Earths seems to be close to 10~M$_\\oplus$ for all spectral types, but the minimum mass of sub-Neptunes increases with the star's mass. This effect, attributed to planet migration, also contributes to the fading of the radius valley for M-planets compared to FGK-planets. While sub-Neptunes are less common around M-dwarfs, smaller ones exhibit lower density than their equivalents around FGK-dwarfs.",
+      "published": "2024-06-06T17:55:58Z",
+      "comment": "18 pages, 11 figures. Accepted for publication in A&A, version with language corrections. (Full abstract in the article)",
+      "primary_category": "astro-ph.EP",
+      "journal_ref": "A&A 688, A59 (2024)",
+      "doi": "10.1051/0004-6361/202449911",
+      "authors": [
+        "L\u00e9na Parc",
+        "Fran\u00e7ois Bouchy",
+        "Julia Venturini",
+        "Caroline Dorn",
+        "Ravit Helled"
+      ]
+    },
+    {
+      "id": "2502.05564v2",
+      "title": "TabICL: A Tabular Foundation Model for In-Context Learning on Large Data",
+      "pdf_url": "https://arxiv.org/pdf/2502.05564v2",
+      "summary": "The long-standing dominance of gradient-boosted decision trees on tabular data is currently challenged by tabular foundation models using In-Context Learning (ICL): setting the training data as context for the test data and predicting in a single forward pass without parameter updates. While TabPFNv2 foundation model excels on tables with up to 10K samples, its alternating column- and row-wise attentions make handling large training sets computationally prohibitive. So, can ICL be effectively scaled and deliver a benefit for larger tables? We introduce TabICL, a tabular foundation model for classification, pretrained on synthetic datasets with up to 60K samples and capable of handling 500K samples on affordable resources. This is enabled by a novel two-stage architecture: a column-then-row attention mechanism to build fixed-dimensional embeddings of rows, followed by a transformer for efficient ICL. Across 200 classification datasets from the TALENT benchmark, TabICL is on par with TabPFNv2 while being systematically faster (up to 10 times), and significantly outperforms all other approaches. On 53 datasets with over 10K samples, TabICL surpasses both TabPFNv2 and CatBoost, demonstrating the potential of ICL for large data. Pretraining code, inference code, and pre-trained models are available at https://github.com/soda-inria/tabicl.",
+      "published": "2025-02-08T13:25:04Z",
+      "comment": "Published at ICML 2025",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Jingang Qu",
+        "David Holzm\u00fcller",
+        "Ga\u00ebl Varoquaux",
+        "Marine Le Morvan"
+      ]
+    },
+    {
+      "id": "2605.07765v1",
+      "title": "Pre-trained Tabular Foundation Models as Versatile Summary Networks for Neural Posterior Estimation",
+      "pdf_url": "https://arxiv.org/pdf/2605.07765v1",
+      "summary": "In this work, we study TabPFN as a training-free, modular summary network for simulation-based Bayesian inference (SBI). Tabular foundation models such as TabPFN are pretrained on broad families of synthetic tabular data-generating processes and adapt at test time through in-context learning, making them natural candidates for SBI, where posterior estimation often depends on learning informative summaries of simulated observations. We propose PFN-NPE: a general recipe that uses a pretrained TabPFN encoder as a fixed summary network for simulator outputs, then pairs the resulting summaries with a downstream inference head chosen for the problem. With normalizing flows as the default inference head, PFN-NPE matches established posterior approximation methods and sometimes outperforms them. More importantly, diagnostic probes show that the TabPFN-derived summaries often preserve useful posterior location and marginal information. These analyses also reveal a limitation in that TabPFN-derived summaries may struggle to represent the joint posterior structure even when the marginals are well recovered. Still, our experiments show that TabPFN can serve as an effective summary network across a diverse set of SBI settings, with the inference network left modular and task-dependent.",
+      "published": "2026-05-08T14:07:10Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Elliot Pickens",
+        "Chiraag Gohel",
+        "Sidharth Satya"
+      ]
+    },
+    {
+      "id": "2606.23766v1",
+      "title": "Machine Learning and Deep Learning for Exoplanet Detection and Atmospheric Characterization with JWST and the Upcoming Ariel Mission",
+      "pdf_url": "https://arxiv.org/pdf/2606.23766v1",
+      "summary": "The detection and atmospheric characterization of exoplanets have entered a new data-intensive era driven by the James Webb Space Telescope and the upcoming Ariel mission. Modern surveys produce millions of light curves and high-resolution spectra that overwhelm traditional pipelines, motivating the rapid integration of Machine Learning and Deep Learning methods into the exoplanet workflow. This review synthesizes the latest progress in applying ML/DL techniques to exoplanet detection (transit identification, candidate vetting, false-positive rejection) and atmospheric characterization (retrieval, detrending, cross-correlation, surrogate modelling) in the context of JWST and Ariel. We start with classical algorithms such as Random Forests and Convolutional Neural Networks, move through Transformers and Recurrent architectures, then survey modern simulation-based inference using Neural Posterior Estimation and Flow Matching Posterior Estimation with normalizing or continuous normalizing flows. We discuss benchmark efforts, including the Ariel Machine Learning Data Challenges (2019 to 2025) hosted with NeurIPS, and key JWST case studies such as the WASP-39b Early Release Science programme. Results indicate that DL approaches consistently match or exceed traditional pipelines in both speed and accuracy, while ML-driven retrievals reduce inference time from CPU-hours to seconds and can accelerate nested-sampling retrievals by factors of 3-8 without compromising Bayesian evidence. We identify outstanding challenges interpretability, calibration of uncertainties under noisy data, hybrid modelling, and the generalization of models across instruments and planet populations and outline a research roadmap spanning the JWST era and beyond into Ariel's launch in 2029.",
+      "published": "2026-06-22T15:26:04Z",
+      "comment": "15 pages",
+      "primary_category": "astro-ph.IM",
+      "authors": [
+        "Muallim Yakubu",
+        "Vwavware Oruaode Jude"
+      ]
+    },
+    {
+      "id": "2611.24812v1",
+      "title": "A Homogeneous Benchmark of Exoplanet Mass-Radius Relations",
+      "pdf_url": "https://arxiv.org/pdf/2611.24812v1",
+      "summary": "The mass-radius ($M$-$R$) relation is fundamental to inferring the bulk composition and internal structure of exoplanets. However, published relations remain difficult to compare directly because studies adopt different planetary samples, fitting procedures, and evaluation metrics. We construct a homogeneous, quality-controlled benchmark of 963 exoplanets with dynamically measured masses and transit radii from the NASA Exoplanet Archive. We compare empirical power laws, probabilistic models, and machine-learning (ML) regressors using point accuracy, interval coverage, and probabilistic calibration. On the full test set, a multi-feature random forest has the lowest root-mean-square error, 0.329~dex in $\\log_{10} M$ versus 0.368~dex for a fitted two-parameter power law ($p = 0.007$ unadjusted; $p = 0.059$ after Holm correction across 13 comparisons). Radius-only ML models perform comparably to the single power law. In three ranges of the measured radius, several methods improve on the power law below 1.6 $R_\\oplus$, but none does between 1.6 and 4 $R_\\oplus$. Including stellar and orbital covariates significantly improves predictions only for low-mass planets ($M < 4.4\\,M_\\oplus$), although this result is sensitive to missing covariate data and weakens when the training and test sets are separated by host star. Within their calibrated radius domains, the published empirical and probabilistic relations remain highly competitive. Finally, a first-order variance decomposition shows that formal measurement uncertainties account for only $\\sim$3\\% of the residual variance (0.067 of 0.401~dex), and the remaining $\\sim$0.396~dex arises from compositional diversity, selection effects, and model approximation error.",
+      "published": "2026-11-18T17:46:21Z",
+      "comment": "Accepted by the Astrophysics Journal",
+      "primary_category": "astro-ph.EP",
+      "authors": [
+        "Ailar Alizadehsabegh",
+        "Soroush Sarabi",
+        "Atila Poro"
+      ]
+    },
+    {
+      "id": "1805.03671v2",
+      "title": "A Framework for Prioritizing the TESS Planetary Candidates Most Amenable to Atmospheric Characterization",
+      "pdf_url": "https://arxiv.org/pdf/1805.03671v2",
+      "summary": "A key legacy of the recently launched TESS mission will be to provide the astronomical community with many of the best transiting exoplanet targets for atmospheric characterization. However, time is of the essence to take full advantage of this opportunity. JWST, although delayed, will still complete its nominal five year mission on a timeline that motivates rapid identification, confirmation, and mass measurement of the top atmospheric characterization targets from TESS. Beyond JWST, future dedicated missions for atmospheric studies such as ARIEL require the discovery and confirmation of several hundred additional sub-Jovian size planets (R_p < 10 R_Earth) orbiting bright stars, beyond those known today, to ensure a successful statistical census of exoplanet atmospheres. Ground-based ELTs will also contribute to surveying the atmospheres of the transiting planets discovered by TESS. Here we present a set of two straightforward analytic metrics, quantifying the expected signal-to-noise in transmission and thermal emission spectroscopy for a given planet, that will allow the top atmospheric characterization targets to be readily identified among the TESS planet candidates. Targets that meet our proposed threshold values for these metrics would be encouraged for rapid follow-up and confirmation via radial velocity mass measurements. Based on the catalog of simulated TESS detections by Sullivan et al. (2015), we determine appropriate cutoff values of the metrics, such that the TESS mission will ultimately yield a sample of $\\sim300$ high-quality atmospheric characterization targets across a range of planet size bins, extending down to Earth-size, potentially habitable worlds.",
+      "published": "2018-05-09T18:01:28Z",
+      "comment": "accepted to PASP",
+      "primary_category": "astro-ph.EP",
+      "doi": "10.1088/1538-3873/aadf6f",
+      "authors": [
+        "Eliza M. -R. Kempton",
+        "Jacob L. Bean",
+        "Dana R. Louie",
+        "Drake Deming",
+        "Daniel D. B. Koll",
+        "Megan Mansfield",
+        "Jessie L. Christiansen",
+        "Mercedes Lopez-Morales",
+        "Mark R. Swain",
+        "Robert T. Zellem",
+        "Sarah Ballard",
+        "Thomas Barclay",
+        "Joanna K. Barstow",
+        "Natasha E. Batalha",
+        "Thomas G. Beatty",
+        "Zach Berta-Thompson",
+        "Jayne Birkby",
+        "Lars A. Buchhave",
+        "David Charbonneau",
+        "Nicolas B. Cowan",
+        "Ian Crossfield",
+        "Miguel de Val-Borro",
+        "Rene Doyon",
+        "Diana Dragomir",
+        "Eric Gaidos",
+        "Kevin Heng",
+        "Renyu Hu",
+        "Stephen R. Kane",
+        "Laura Kreidberg",
+        "Matthias Mallonn",
+        "Caroline V. Morley",
+        "Norio Narita",
+        "Valerio Nascimbeni",
+        "Enric Palle",
+        "Elisa V. Quintana",
+        "Emily Rauscher",
+        "Sara Seager",
+        "Evgenya L. Shkolnik",
+        "David K. Sing",
+        "Alessandro Sozzetti",
+        "Keivan G. Stassun",
+        "Jeff A. Valenti",
+        "Carolina von Essen"
+      ]
+    },
+    {
+      "id": "1906.04253v1",
+      "title": "Growth Model Interpretation of Planet Size Distribution",
+      "pdf_url": "https://arxiv.org/pdf/1906.04253v1",
+      "summary": "The radii and orbital periods of 4000+ confirmed/candidate exoplanets have been precisely measured by the Kepler mission. The radii show a bimodal distribution, with two peaks corresponding to smaller planets (likely rocky) and larger intermediate-size planets, respectively. While only the masses of the planets orbiting the brightest stars can be determined by ground-based spectroscopic observations, these observations allow calculation of their average densities placing constraints on the bulk compositions and internal structures. Yet an important question about the composition of planets ranging from 2 to 4 Earth radii still remains. They may either have a rocky core enveloped in a H2-He gaseous envelope (gas dwarfs) or contain a significant amount of multi-component, H2O-dominated ices/fluids (water worlds). Planets in the mass range of 10-15 Earth masses, if half-ice and half-rock by mass, have radii of 2.5 Earth radii, which exactly match the second peak of the exoplanet radius bimodal distribution. Any planet in the 2-4 Earth radii range requires a gas envelope of at most a few mass percentage points, regardless of the core composition. To resolve the ambiguity of internal compositions, we use a growth model and conduct Monte Carlo simulations to demonstrate that many intermediate-size planets are water worlds.",
+      "published": "2019-06-10T19:56:44Z",
+      "comment": "PNAS link: https://www.pnas.org/content/116/20/9723 Complete data and mass-radius tables are available at: https://www.cfa.harvard.edu/~lzeng/planetmodels.html",
+      "primary_category": "astro-ph.EP",
+      "journal_ref": "PNAS May 2019, 116 (20) 9723-9728",
+      "doi": "10.1073/pnas.1812905116",
+      "authors": [
+        "Li Zeng",
+        "Stein B. Jacobsen",
+        "Dimitar D. Sasselov",
+        "Michail I. Petaev",
+        "Andrew Vanderburg",
+        "Mercedes Lopez-Morales",
+        "Juan Perez-Mercader",
+        "Thomas R. Mattsson",
+        "Gongjie Li",
+        "Matthew Z. Heising",
+        "Aldo S. Bonomo",
+        "Mario Damasso",
+        "Travis A. Berger",
+        "Hao Cao",
+        "Amit Levi",
+        "Robin D. Wordsworth"
+      ]
+    },
+    {
+      "id": "2408.16829v1",
+      "title": "Maven: A Multimodal Foundation Model for Supernova Science",
+      "pdf_url": "https://arxiv.org/pdf/2408.16829v1",
+      "summary": "A common setting in astronomy is the availability of a small number of high-quality observations, and larger amounts of either lower-quality observations or synthetic data from simplified models. Time-domain astrophysics is a canonical example of this imbalance, with the number of supernovae observed photometrically outpacing the number observed spectroscopically by multiple orders of magnitude. At the same time, no data-driven models exist to understand these photometric and spectroscopic observables in a common context. Contrastive learning objectives, which have grown in popularity for aligning distinct data modalities in a shared embedding space, provide a potential solution to extract information from these modalities. We present Maven, the first foundation model for supernova science. To construct Maven, we first pre-train our model to align photometry and spectroscopy from 0.5M synthetic supernovae using a constrastive objective. We then fine-tune the model on 4,702 observed supernovae from the Zwicky Transient Facility. Maven reaches state-of-the-art performance on both classification and redshift estimation, despite the embeddings not being explicitly optimized for these tasks. Through ablation studies, we show that pre-training with synthetic data improves overall performance. In the upcoming era of the Vera C. Rubin Observatory, Maven serves as a Rosetta Stone for leveraging large, unlabeled and multimodal time-domain datasets.",
+      "published": "2024-08-29T18:00:05Z",
+      "comment": "code: https://github.com/ThomasHelfer/multimodal-supernovae data: https://huggingface.co/datasets/thelfer/multimodal_supernovae",
+      "primary_category": "astro-ph.HE",
+      "authors": [
+        "Gemma Zhang",
+        "Thomas Helfer",
+        "Alexander T. Gagliano",
+        "Siddharth Mishra-Sharma",
+        "V. Ashley Villar"
+      ]
+    },
+    {
+      "id": "2311.12593v2",
+      "title": "The mass-radius relation of exoplanets, revisited",
+      "pdf_url": "https://arxiv.org/pdf/2311.12593v2",
+      "summary": "Determining the mass-radius ($M$-$R$) relation of exoplanets is important for exoplanet characterization. Here we present a re-analysis of the $M$-$R$ relations and their transitions using exoplanetary data from the PlanetS catalog which only includes planets with reliable mass and radius determinations. We find that \"small planets\" correspond to planets with masses of up to $\\sim4.4 M_\\oplus$ (within 17%) where $R \\propto M^{0.27}$. Planets with masses between $\\sim4.4$ and $127 M_\\oplus$ (within 5%) can be viewed as \"intermediate-mass\" planets, where $R \\propto M^{0.67}$. Massive planets, or gas giant planets, are found to have masses beyond $127 M_\\oplus$ with an $M$-$R$ relation of $R \\propto M^{-0.06}$. By analyzing the radius-density relation we also find that the transition between \"small\" to \"intermediate-size\" planets occurs at a planetary radius of $\\sim1.6 R_\\oplus$ (within 3%). Our results are consistent with previous studies and provide an ideal fit for the currently-measured planetary population.",
+      "published": "2023-11-21T13:30:11Z",
+      "comment": "8 pages, 4 figures, 4 tables, submitted to Astronomy & Astrophysics, significantly revised version with a new regression method and updated results",
+      "primary_category": "astro-ph.EP",
+      "journal_ref": "A&A 686, A296 (2024)",
+      "doi": "10.1051/0004-6361/202348690",
+      "authors": [
+        "Simon M\u00fcller",
+        "Jana Baron",
+        "Ravit Helled",
+        "Fran\u00e7ois Bouchy",
+        "L\u00e9na Parc"
+      ]
+    },
+    {
+      "id": "2510.17960v1",
+      "title": "AION-1: Omnimodal Foundation Model for Astronomical Sciences",
+      "pdf_url": "https://arxiv.org/pdf/2510.17960v1",
+      "summary": "While foundation models have shown promise across a variety of fields, astronomy still lacks a unified framework for joint modeling across its highly diverse data modalities. In this paper, we present AION-1, a family of large-scale multimodal foundation models for astronomy. AION-1 integrates heterogeneous imaging, spectroscopic, and scalar data using a two-stage architecture: modality-specific tokenization followed by transformer-based masked modeling of cross-modal token sequences. The model is pretrained on five large-scale surveys: Legacy Survey, Hyper Suprime-Cam (HSC), Sloan Digital Sky Survey (SDSS), Dark Energy Spectroscopic Instrument (DESI), and Gaia. These span more than 200 million observations of stars, galaxies, and quasars. With a single frozen encoder, AION-1 achieves strong results on a broad suite of downstream tasks, including galaxy and stellar property estimation, galaxy morphology classification, similarity-based retrieval, galaxy image segmentation, and spectral super-resolution. We release AION-1 model variants ranging from 300 M to 3.1 B parameters. Beyond astronomy, AION-1 provides a scalable blueprint for multimodal scientific foundation models that can seamlessly integrate noisy, instrument-specific observations. All code, tokenizers, pretrained weights, and a lightweight evaluation suite are released under an open-source license.",
+      "published": "2025-10-20T18:00:00Z",
+      "comment": "Accepted at Neural Information Processing Systems (2025)",
+      "primary_category": "astro-ph.IM",
+      "authors": [
+        "Liam Parker",
+        "Francois Lanusse",
+        "Jeff Shen",
+        "Ollie Liu",
+        "Tom Hehir",
+        "Leopoldo Sarra",
+        "Lucas Meyer",
+        "Micah Bowles",
+        "Sebastian Wagner-Carena",
+        "Helen Qu",
+        "Siavash Golkar",
+        "Alberto Bietti",
+        "Hatim Bourfoune",
+        "Nathan Casserau",
+        "Pierre Cornette",
+        "Keiya Hirashima",
+        "Geraud Krawezik",
+        "Ruben Ohana",
+        "Nicholas Lourie",
+        "Michael McCabe",
+        "Rudy Morel",
+        "Payel Mukhopadhyay",
+        "Mariel Pettee",
+        "Bruno Regaldo-Saint Blancard",
+        "Kyunghyun Cho",
+        "Miles Cranmer",
+        "Shirley Ho"
+      ]
+    },
+    {
+      "id": "2504.17660v2",
+      "title": "Effortless, Simulation-Efficient Bayesian Inference using Tabular Foundation Models",
+      "pdf_url": "https://arxiv.org/pdf/2504.17660v2",
+      "summary": "Simulation-based inference (SBI) offers a flexible and general approach to performing Bayesian inference: In SBI, a neural network is trained on synthetic data simulated from a model and used to rapidly infer posterior distributions for observed data. A key goal for SBI is to achieve accurate inference with as few simulations as possible, especially for expensive simulators. In this work, we address this challenge by repurposing recent probabilistic foundation models for tabular data: We show how tabular foundation models -- specifically TabPFN -- can be used as pre-trained autoregressive conditional density estimators for SBI. We propose Neural Posterior Estimation with Prior-data Fitted Networks (NPE-PFN) and show that it is competitive with current SBI approaches in terms of accuracy for both benchmark tasks and two complex scientific inverse problems. Crucially, it often substantially outperforms them in terms of simulation efficiency, sometimes requiring orders of magnitude fewer simulations. NPE-PFN eliminates the need for inference network selection, training, and hyperparameter tuning. We also show that it exhibits superior robustness to model misspecification and can be scaled to simulation budgets that exceed the context size limit of TabPFN. NPE-PFN provides a new direction for SBI, where training-free, general-purpose inference models offer efficient, easy-to-use, and flexible solutions for a wide range of stochastic inverse problems.",
+      "published": "2025-04-24T15:29:39Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Julius Vetter",
+        "Manuel Gloeckler",
+        "Daniel Gedon",
+        "Jakob H. Macke"
+      ]
+    },
+    {
+      "id": "2603.26611v1",
+      "title": "Benchmarking Tabular Foundation Models for Conditional Density Estimation in Regression",
+      "pdf_url": "https://arxiv.org/pdf/2603.26611v1",
+      "summary": "Conditional density estimation (CDE) - recovering the full conditional distribution of a response given tabular covariates - is essential in settings with heteroscedasticity, multimodality, or asymmetric uncertainty. Recent tabular foundation models, such as TabPFN and TabICL, naturally produce predictive distributions, but their effectiveness as general-purpose CDE methods has not been systematically evaluated, unlike their performance for point prediction, which is well studied. We benchmark three tabular foundation model variants against a diverse set of parametric, tree-based, and neural CDE baselines on 39 real-world datasets, across training sizes from 50 to 20,000, using six metrics covering density accuracy, calibration, and computation time. Across all sample sizes, foundation models achieve the best CDE loss, log-likelihood, and CRPS on the large majority of datasets tested. Calibration is competitive at small sample sizes but, for some metrics and datasets, lags behind task-specific neural baselines at larger sample sizes, suggesting that post-hoc recalibration may be a valuable complement. In a photometric redshift case study using SDSS DR18, TabPFN exposed to 50,000 training galaxies outperforms all baselines trained on the full 500,000-galaxy dataset. Taken together, these results establish tabular foundation models as strong off-the-shelf conditional density estimators.",
+      "published": "2026-03-27T17:07:21Z",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Rafael Izbicki",
+        "Pedro L. C. Rodrigues"
+      ]
+    },
+    {
+      "id": "2410.06922v1",
+      "title": "Estimating Exoplanet Mass using Machine Learning on Incomplete Datasets",
+      "pdf_url": "https://arxiv.org/pdf/2410.06922v1",
+      "summary": "The exoplanet archive is an incredible resource of information on the properties of discovered extrasolar planets, but statistical analysis has been limited by the number of missing values. One of the most informative bulk properties is planet mass, which is particularly challenging to measure with more than 70\\% of discovered planets with no measured value. We compare the capabilities of five different machine learning algorithms that can utilize multidimensional incomplete datasets to estimate missing properties for imputing planet mass. The results are compared when using a partial subset of the archive with a complete set of six planet properties, and where all planet discoveries are leveraged in an incomplete set of six and eight planet properties. We find that imputation results improve with more data even when the additional data is incomplete, and allows a mass prediction for any planet regardless of which properties are known. Our favored algorithm is the newly developed $k$NN$\\times$KDE, which can return a probability distribution for the imputed properties. The shape of this distribution can indicate the algorithm's level of confidence, and also inform on the underlying demographics of the exoplanet population. We demonstrate how the distributions can be interpreted with a series of examples for planets where the discovery was made with either the transit method, or radial velocity method. Finally, we test the generative capability of the $k$NN$\\times$KDE to create a large synthetic population of planets based on the archive, and identify potential categories of planets from groups of properties in the multidimensional space. All codes are Open Source.",
+      "published": "2024-10-09T14:19:33Z",
+      "comment": "30 pages, 14 figures, 1 table. Accepted for publication in the Open Journal of Astrophysics",
+      "primary_category": "astro-ph.EP",
+      "doi": "10.33232/001c.124538",
+      "authors": [
+        "Florian Lalande",
+        "Elizabeth Tasker",
+        "Kenji Doya"
+      ]
+    },
+    {
+      "id": "2608.10280v1",
+      "title": "Tabular foundation models for the estimation of probabilistic quasar photometric redshifts in S-PLUS",
+      "pdf_url": "https://arxiv.org/pdf/2608.10280v1",
+      "summary": "We assess whether tabular foundation models can be used as off-the-shelf probabilistic photometric-redshift estimators for quasars in the 12-band S-PLUS DR6 survey, where colour-redshift degeneracies produce multi-modal posteriors and spectroscopic training sets are shifted relative to the photometric population. TabPFN 2.5, RealTabPFN 2.5, and TabICL are benchmarked against eight task-specific baselines, including linear conditional Gaussians, FlexZBoost, mixture-density networks, normalising flows, random forests, and gradient-boosted trees, with training sets from 500 to 121,626 quasars, using both density and point-prediction metrics, together with importance-weighted scores that approximate deployment on the photometric target sample. TabPFN 2.5 is best or statistically tied for best on all metrics except the unweighted CDE loss, on which the normalising flow is statistically tied and attains the lowest mean value; its largest gains occur for small training sets and in difficult regimes (very bright and faint sources, high redshift), while retaining near-nominal calibration under covariate shift. Its main practical cost is inference: with frozen weights, large support and target catalogues require substantial GPU/accelerator memory, and full-catalogue deployment may need support-set subsampling or distillation. SHAP attributions identify WISE W1/W2 as the strongest individual predictors, with UV and optical bands offering non-negligible refinements. We conclude that TabPFN 2.5 is a strong default for probabilistic quasar photo-z estimation, particularly when training data are limited or when calibration under covariate shift is critical.",
+      "published": "2026-08-10T22:23:05Z",
+      "comment": "28 pages, 10 figures, 6 tables. Submitted to the AAS Journals",
+      "primary_category": "astro-ph.IM",
+      "authors": [
+        "Raquel R. Valen\u00e7a",
+        "Lilianne Nakazono",
+        "Rafael Izbicki",
+        "Marco Henrique de Almeida In\u00e1cio",
+        "Bruno Marcondes e Resende",
+        "Maycon Jorge Del\u00e1qua da Silva",
+        "Kiana Coimbra Buin Lins",
+        "Natanael M. Cardoso",
+        "Claudia Mendes de Oliveira"
+      ]
+    }
+  ]
+}

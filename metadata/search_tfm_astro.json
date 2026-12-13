@@ -1,0 +1,82 @@
+﻿{
+  "status": "success",
+  "results_count": 5,
+  "papers": [
+    {
+      "id": "2612.05281v1",
+      "title": "Gaia Data Release 4: MACCHININOS: MAchine-learning Cascade Classification via HIerarchical Nested INference On variable Stars",
+      "pdf_url": "https://arxiv.org/pdf/2612.05281v1",
+      "summary": "Machine learning is increasingly used to handle the large volumes of variable sources observed by Gaia. The forthcoming Gaia Data Release 4 (DR4), spanning 66 months of observations, will allow the Specific Object Study (SOS) Cep&RRL pipeline to confirm the classification and derive precise pulsation parameters for hundreds of thousands of RR Lyrae (RRL) stars. To optimise the validation of Gaia DR4 RRL candidates, we developed MACCHININOS, an automated classification framework supporting the pipeline. It is a hierarchical Funnel Architecture chaining an unsupervised Autoencoder gate, a permissive Balanced Random Forest Gatekeeper, an in-context-learning Specialist (TabPFN) and an XGBoost Generalist, with an explicit rejection-fallback path for ambiguous candidates. We tested it on a sub-sample of Gaia DR4 sources with two variants using 17 and 13 tabular descriptors, the latter excluding third-order Fourier parameters, undetermined for poorly sampled sources; both were trained on ~188,000 verified RRLs and 11,939 catalogued contaminants. The cascade reaches a precision and a recall of 0.94 on the rare sub-types in both variants, halving the rare-class losses of four flat classifiers trained on the same data, each at its optimal threshold. The anomaly gate rejects ~91% of the contaminants while retaining ~95% of the genuine RRLs, and overall contaminant rejection exceeds 99.8%. Of the resulting candidates, 29,828 survive the Period-Wesenheit validation: 21,987 have a literature counterpart and 7,841 are potential new discoveries, while 16,215 were present in the DR3 general classifier tables but absent from the DR3 vari_rrlyrae catalogue. MACCHININOS thus provides a homogeneous, reproducible validation layer for the SOS Cep&RRL analysis, focusing human effort on genuinely ambiguous objects, and is transferable to future releases and wide-field surveys such as LSST.",
+      "published": "2026-12-03T09:01:29Z",
+      "primary_category": "astro-ph.SR",
+      "authors": [
+        "Lorenzo Monti",
+        "Alessia Garofalo",
+        "Gisella Clementini",
+        "Tatiana Murvaveva",
+        "Roberto Molinaro"
+      ]
+    },
+    {
+      "id": "2610.39332v1",
+      "title": "Tabular Foundation Models Dramatically Outperform Bespoke Photometric Redshift Estimators",
+      "pdf_url": "https://arxiv.org/pdf/2610.39332v1",
+      "summary": "Estimating galaxy redshifts (a proxy for distance) from imaging data alone, also known as photometric redshifts (photo-$z$'s), is essential for studies of extragalactic astrophysics and cosmology. However, data-driven estimators rely on spectroscopic training datasets, which are scarce and systematically biased toward bright and easily observed galaxies. In this work, we show that tabular foundation models (TFMs), whose synthetic pretraining amounts to a learned prior over regression problems, can outperform bespoke estimators using only in-context learning. Evaluating on a widely used benchmark dataset, we find that TFMs predicting full probability distributions in a single forward pass systematically outperform bespoke estimators across both representative and biased training data regimes, matching or exceeding baselines trained on over $40{,}000$ galaxies with just $1{,}000$ training context examples. We also show that the TFM advantage is largest when little to no calibration data are available, and that it persists even when the bespoke baselines are supplemented with up to $10{,}000$ representative calibration spectra. This shows that TFMs offer a sample-efficient framework for upcoming imaging-only astronomical surveys, where observational selection bias can be mitigated simply by including a small representative calibration sample in context.",
+      "published": "2026-10-29T04:27:04Z",
+      "comment": "Accepted for 9th Workshop on Machine Learning and the Physical Sciences (ML4PS 2026)",
+      "primary_category": "astro-ph.IM",
+      "authors": [
+        "Biprateep Dey",
+        "Joshua S. Speagle"
+      ]
+    },
+    {
+      "id": "2609.02766v3",
+      "title": "Do Tabular Foundation Models Know Physics? Contamination, Units, and the Deterministic Limit",
+      "pdf_url": "https://arxiv.org/pdf/2609.02766v3",
+      "summary": "Tabular foundation models (TFMs) learn to fill in tables the way language models fill in text --- and tables are arguably the format in which most physical measurement arrives. Did they learn any physics in the process? They are Bayesian by construction, so the question is what their prior contains. We probe it directly, evaluating four of them ($\\texttt{TabPFN-3}$, $\\texttt{TabICLv2}$, $\\texttt{TabDPT}$ and $\\texttt{Real-TabPFN-2.5}$) against six baselines on datasets sampled from 316 physical equations, in and out of domain. TFMs dominate, out of the box and after tuning. But they struggle to represent noiseless deterministic mechanisms in their uncertainty, and show no sign of exploiting physical units: they interpolate physics without yet being able to act as physical models.",
+      "published": "2026-09-02T16:05:40Z",
+      "comment": "5 pages (4 figures, 1 table), plus appendix. Accepted at the Representations for the Physical Sciences Workshop @ NeurIPS 2026",
+      "primary_category": "cs.LG",
+      "authors": [
+        "Wassim Tenachi",
+        "Yashar Hezaveh",
+        "Laurence Perreault Levasseur",
+        "Pierre-Luc Bacon"
+      ]
+    },
+    {
+      "id": "2608.10280v1",
+      "title": "Tabular foundation models for the estimation of probabilistic quasar photometric redshifts in S-PLUS",
+      "pdf_url": "https://arxiv.org/pdf/2608.10280v1",
+      "summary": "We assess whether tabular foundation models can be used as off-the-shelf probabilistic photometric-redshift estimators for quasars in the 12-band S-PLUS DR6 survey, where colour-redshift degeneracies produce multi-modal posteriors and spectroscopic training sets are shifted relative to the photometric population. TabPFN 2.5, RealTabPFN 2.5, and TabICL are benchmarked against eight task-specific baselines, including linear conditional Gaussians, FlexZBoost, mixture-density networks, normalising flows, random forests, and gradient-boosted trees, with training sets from 500 to 121,626 quasars, using both density and point-prediction metrics, together with importance-weighted scores that approximate deployment on the photometric target sample. TabPFN 2.5 is best or statistically tied for best on all metrics except the unweighted CDE loss, on which the normalising flow is statistically tied and attains the lowest mean value; its largest gains occur for small training sets and in difficult regimes (very bright and faint sources, high redshift), while retaining near-nominal calibration under covariate shift. Its main practical cost is inference: with frozen weights, large support and target catalogues require substantial GPU/accelerator memory, and full-catalogue deployment may need support-set subsampling or distillation. SHAP attributions identify WISE W1/W2 as the strongest individual predictors, with UV and optical bands offering non-negligible refinements. We conclude that TabPFN 2.5 is a strong default for probabilistic quasar photo-z estimation, particularly when training data are limited or when calibration under covariate shift is critical.",
+      "published": "2026-08-10T22:23:05Z",
+      "comment": "28 pages, 10 figures, 6 tables. Submitted to the AAS Journals",
+      "primary_category": "astro-ph.IM",
+      "authors": [
+        "Raquel R. Valen\u00e7a",
+        "Lilianne Nakazono",
+        "Rafael Izbicki",
+        "Marco Henrique de Almeida In\u00e1cio",
+        "Bruno Marcondes e Resende",
+        "Maycon Jorge Del\u00e1qua da Silva",
+        "Kiana Coimbra Buin Lins",
+        "Natanael M. Cardoso",
+        "Claudia Mendes de Oliveira"
+      ]
+    },
+    {
+      "id": "2507.03088v2",
+      "title": "Towards a unified scheme of blazar evolution",
+      "pdf_url": "https://arxiv.org/pdf/2507.03088v2",
+      "summary": "Machine learning (ML) and deep learning (DL) techniques are increasingly used across astrophysics, enabled by the growing availability of data and improved acquisition methods. These approaches now support tasks from redshift estimation to source classification. In this work, we aim to (i) classify blazars from the Fermi 4LAC-DR3 catalogue, in particular to identify the likely origin of blazars of uncertain type (BCUs), and (ii) investigate the full blazar sample to study their structure and redshift-luminosity evolution. We focus especially on the transition region between Flat Spectrum Radio Quasars (FSRQs) and BL Lacertae objects (BL Lacs), which may yield insights into accretion disk evolution. We examine Changing-Look Blazars (CLBs) as potential intermediates in this transition. We implement a classification pipeline using both a strong benchmark model (XGBoost) and a foundation model pre-trained on millions of tabular datasets (TabPFN). By extracting and reducing the high-dimensional latent space of the best model, we provide a 2D representation of the blazar population. This reveals a continuum between FSRQs and BL Lacs, including CLBs as transitional sources. These results support a scenario of gradual evolution from radiatively efficient (FSRQ-like) to inefficient (BL Lac-like) accretion. Ultimately, we show that a single probability score, combined with the latent space, offers a new framework for interpreting blazar diversity beyond discrete classes.",
+      "published": "2025-07-03T18:01:43Z",
+      "comment": "20 pages, 16 figures, 3 tables, accepted for publication in A&A",
+      "primary_category": "astro-ph.HE",
+      "authors": [
+        "E. Oukacha",
+        "Y. Becherini"
+      ]
+    }
+  ]
+}

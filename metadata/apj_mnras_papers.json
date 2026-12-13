@@ -1,0 +1,224 @@
+{
+  "status": "success",
+  "results_count": 12,
+  "papers": [
+    {
+      "id": "2004.10755v1",
+      "title": "Assessment of Supervised Machine Learning for Atmospheric Retrieval of Exoplanets",
+      "pdf_url": "https://arxiv.org/pdf/2004.10755v1",
+      "summary": "Atmospheric retrieval of exoplanets from spectroscopic observations requires an extensive exploration of a highly degenerate and high-dimensional parameter space to accurately constrain atmospheric parameters. Retrieval methods commonly conduct Bayesian parameter estimation and statistical inference using sampling algorithms such as Markov Chain Monte Carlo (MCMC) or Nested Sampling. Recently several attempts have been made to use machine learning algorithms either to complement or replace fully Bayesian methods. While much progress has been made, these approaches are still at times unable to accurately reproduce results from contemporary Bayesian retrievals. The goal of our present work is to investigate the efficacy of machine learning for atmospheric retrieval. As a case study, we use the Random Forest supervised machine learning algorithm which has been applied previously with some success for atmospheric retrieval of the hot Jupiter WASP-12b using its near-infrared transmission spectrum. We reproduce previous results using the same approach and the same semi-analytic models, and subsequently extend this method to develop a new algorithm that results in a closer match to a fully Bayesian retrieval. We combine this new method with a fully numerical atmospheric model and demonstrate excellent agreement with a Bayesian retrieval of the transmission spectrum of another hot Jupiter, HD 209458b. Despite this success, and achieving high computational efficiency, we still find that the machine learning approach is computationally prohibitive for high-dimensional parameter spaces that are routinely explored with Bayesian retrievals with modest computational resources. We discuss the trade offs and potential avenues for the future.",
+      "published": "2020-04-22T18:00:00Z",
+      "comment": "13 pages, 14 figures. Accepted for publication in MNRAS",
+      "primary_category": "astro-ph.EP",
+      "doi": "10.1093/mnras/staa1150",
+      "authors": [
+        "Matthew C. Nixon",
+        "Nikku Madhusudhan"
+      ]
+    },
+    {
+      "id": "2301.07143v3",
+      "title": "Revisiting mass-radius relationships for exoplanet populations: a machine learning insight",
+      "pdf_url": "https://arxiv.org/pdf/2301.07143v3",
+      "summary": "The growing number of exoplanet discoveries and advances in machine learning techniques have opened new avenues for exploring and understanding the characteristics of worlds beyond our Solar System. In this study, we employ efficient machine learning approaches to analyze a dataset comprising 762 confirmed exoplanets and eight Solar System planets, aiming to characterize their fundamental quantities. By applying different unsupervised clustering algorithms, we classify the data into two main classes: 'small' and 'giant' planets, with cut-off values at $R_{p}=8.13R_{\\oplus}$ and $M_{p}=52.48M_{\\oplus}$. This classification reveals an intriguing distinction: giant planets have lower densities, suggesting higher H-He mass fractions, while small planets are denser, composed mainly of heavier elements. We apply various regression models to uncover correlations between physical parameters and their predictive power for exoplanet radius. Our analysis highlights that planetary mass, orbital period, and stellar mass play crucial roles in predicting exoplanet radius. Among the models evaluated, the Support Vector Regression consistently outperforms others, demonstrating its promise for obtaining accurate planetary radius estimates. Furthermore, we derive parametric equations using the M5P and Markov Chain Monte Carlo methods. Notably, our study reveals a noteworthy result: small planets exhibit a positive linear mass-radius relation, aligning with previous findings. Conversely, for giant planets, we observe a strong correlation between planetary radius and the mass of their host stars, which might provide intriguing insights into the relationship between giant planet formation and stellar characteristics.",
+      "published": "2023-01-17T19:15:06Z",
+      "comment": "Accepted for publication in MNRAS. 17 pages, 18 figures",
+      "primary_category": "astro-ph.EP",
+      "authors": [
+        "Mahdiyar Mousavi-Sadr",
+        "Davood M. Jassur",
+        "Ghassem Gozaliasl"
+      ]
+    },
+    {
+      "id": "2308.10944v3",
+      "title": "Towards an astronomical foundation model for stars with a Transformer-based model",
+      "pdf_url": "https://arxiv.org/pdf/2308.10944v3",
+      "summary": "Rapid strides are currently being made in the field of artificial intelligence using Transformer-based models like Large Language Models (LLMs). The potential of these methods for creating a single, large, versatile model in astronomy has not yet been explored. In this work, we propose a framework for data-driven astronomy that uses the same core techniques and architecture as used by LLMs. Using a variety of observations and labels of stars as an example, we build a Transformer-based model and train it in a self-supervised manner with cross-survey data sets to perform a variety of inference tasks. In particular, we demonstrate that a $\\textit{single}$ model can perform both discriminative and generative tasks even if the model was not trained or fine-tuned to do any specific task. For example, on the discriminative task of deriving stellar parameters from Gaia XP spectra, we achieve an accuracy of 47 K in $T_\\mathrm{eff}$, 0.11 dex in $\\log{g}$, and 0.07 dex in $[\\mathrm{M/H}]$, outperforming an expert $\\texttt{XGBoost}$ model in the same setting. But the same model can also generate XP spectra from stellar parameters, inpaint unobserved spectral regions, extract empirical stellar loci, and even determine the interstellar extinction curve. Our framework demonstrates that building and training a $\\textit{single}$ foundation model without fine-tuning using data and parameters from multiple surveys to predict unmeasured observations and parameters is well within reach. Such \"Large Astronomy Models\" trained on large quantities of observational data will play a large role in the analysis of current and future large surveys.",
+      "published": "2023-08-21T18:00:05Z",
+      "primary_category": "astro-ph.IM",
+      "doi": "10.1093/mnras/stad3015",
+      "authors": [
+        "Henry W. Leung",
+        "Jo Bovy"
+      ]
+    },
+    {
+      "id": "2304.14283v1",
+      "title": "Distinguishing a planetary transit from false positives: a Transformer-based classification for planetary transit signals",
+      "pdf_url": "https://arxiv.org/pdf/2304.14283v1",
+      "summary": "Current space-based missions, such as the Transiting Exoplanet Survey Satellite (TESS), provide a large database of light curves that must be analysed efficiently and systematically. In recent years, deep learning (DL) methods, particularly convolutional neural networks (CNN), have been used to classify transit signals of candidate exoplanets automatically. However, CNNs have some drawbacks; for example, they require many layers to capture dependencies on sequential data, such as light curves, making the network so large that it eventually becomes impractical. The self-attention mechanism is a DL technique that attempts to mimic the action of selectively focusing on some relevant things while ignoring others. Models, such as the Transformer architecture, were recently proposed for sequential data with successful results. Based on these successful models, we present a new architecture for the automatic classification of transit signals. Our proposed architecture is designed to capture the most significant features of a transit signal and stellar parameters through the self-attention mechanism. In addition to model prediction, we take advantage of attention map inspection, obtaining a more interpretable DL approach. Thus, we can identify the relevance of each element to differentiate a transit signal from false positives, simplifying the manual examination of candidates. We show that our architecture achieves competitive results concerning the CNNs applied for recognizing exoplanetary transit signals in data from the TESS telescope. Based on these results, we demonstrate that applying this state-of-the-art DL model to light curves can be a powerful technique for transit signal detection while offering a level of interpretability.",
+      "published": "2023-04-27T15:43:25Z",
+      "primary_category": "astro-ph.EP",
+      "journal_ref": "Monthly Notices of the Royal Astronomical Society, Volume 522, Issue 3, July 2023",
+      "doi": "10.1093/mnras/stad1173",
+      "authors": [
+        "Helem Salinas",
+        "Karim Pichara",
+        "Rafael Brahm",
+        "Francisco P\u00e9rez-Galarce",
+        "Domingo Mery"
+      ]
+    },
+    {
+      "id": "1603.08614v2",
+      "title": "Probabilistic Forecasting of the Masses and Radii of Other Worlds",
+      "pdf_url": "https://arxiv.org/pdf/1603.08614v2",
+      "summary": "Mass and radius are two of the most fundamental properties of an astronomical object. Increasingly, new planet discoveries are being announced with a measurement of one of these terms, but not both. This has led to a growing need to forecast the missing quantity using the other, especially when predicting the detectability of certain follow-up observations. We present am unbiased forecasting model built upon a probabilistic mass-radius relation conditioned on a sample of 316 well-constrained objects. Our publicly available code, Forecaster, accounts for observational errors, hyper-parameter uncertainties and the intrinsic dispersions observed in the calibration sample. By conditioning our model upon a sample spanning dwarf planets to late-type stars, Forecaster can predict the mass (or radius) from the radius (or mass) for objects covering nine orders-of-magnitude in mass. Classification is naturally performed by our model, which uses four classes we label as Terran worlds, Neptunian worlds, Jovian worlds and stars. Our classification identifies dwarf planets as merely low-mass Terrans (like the Earth), and brown dwarfs as merely high-mass Jovians (like Jupiter). We detect a transition in the mass-radius relation at $2.0_{-0.6}^{+0.7} M_\\oplus$, which we associate with the divide between solid, Terran worlds and Neptunian worlds. This independent analysis adds further weight to the emerging consensus that rocky Super-Earths represent a narrower region of parameter space than originally thought. Effectively, then, the Earth is the Super-Earth we have been looking for.",
+      "published": "2016-03-29T02:08:39Z",
+      "comment": "Accepted in ApJ. New robustness test added, results unchanged. Forecaster code is available at https://github.com/chenjj2/forecaster",
+      "primary_category": "astro-ph.EP",
+      "doi": "10.3847/1538-4357/834/1/17",
+      "authors": [
+        "Jingjing Chen",
+        "David M. Kipping"
+      ]
+    },
+    {
+      "id": "2509.22311v2",
+      "title": "Galaxy Zoo: Cosmic Dawn -- morphological classifications for over 41,000 galaxies in the Euclid Deep Field North from the Hawaii Two-0 Cosmic Dawn survey",
+      "pdf_url": "https://arxiv.org/pdf/2509.22311v2",
+      "summary": "We present morphological classifications of over 41,000 galaxies out to $z_{\\rm phot}\\sim2.5$ across six square degrees of the Euclid Deep Field North (EDFN) from the Hawaii Twenty Square Degree (H20) survey, a part of the wider Cosmic Dawn survey. Galaxy Zoo citizen scientists play a crucial role in the examination of large astronomical data sets through crowdsourced data mining of extragalactic imaging. This iteration, Galaxy Zoo: Cosmic Dawn (GZCD), saw tens of thousands of volunteers and the deep learning foundation model Zoobot collectively classify objects in ultra-deep multiband Hyper Suprime-Cam (HSC) imaging down to a depth of $m_{HSC-i} = 21.5$. Here, we present the details and general analysis of this iteration, including the use of Zoobot in an active learning cycle to improve both model performance and volunteer experience, as well as the discovery of 51 new gravitational lenses in the EDFN. We also announce the public data release of the classifications for over 45,000 subjects, including more than 41,000 galaxies (median $z_{\\rm phot}$ of $0.42\\pm0.23$), along with their associated image cutouts. This data set provides a valuable opportunity for follow-up imaging of objects in the EDFN as well as acting as a truth set for training deep learning models for application to ground-based surveys like that of the Ultraviolet Near-Infrared Optical Northern Survey (UNIONS) collaboration and the newly operational Vera C. Rubin Observatory.",
+      "published": "2025-09-26T13:14:32Z",
+      "comment": "23 pages; 21 figures; 3 tables; accepted for publication in MNRAS",
+      "primary_category": "astro-ph.GA",
+      "journal_ref": "MNRAS, 546:3 (2026)",
+      "doi": "10.1093/mnras/staf2250",
+      "authors": [
+        "James Pearson",
+        "Hugh Dickinson",
+        "Stephen Serjeant",
+        "Mike Walmsley",
+        "Lucy Fortson",
+        "Sandor Kruk",
+        "Karen L. Masters",
+        "Brooke D. Simmons",
+        "R. J. Smethurst",
+        "Chris Lintott",
+        "Lukas Zalesky",
+        "Conor McPartland",
+        "John R. Weaver",
+        "Sune Toft",
+        "Dave Sanders",
+        "Nima Chartab",
+        "Henry Joy McCracken",
+        "Bahram Mobasher",
+        "Istvan Szapudi",
+        "Noah East",
+        "Wynne Turner",
+        "Matthew Malkan",
+        "William J. Pearson",
+        "Tomotsugu Goto",
+        "Nagisa Oi"
+      ]
+    },
+    {
+      "id": "2502.18045v2",
+      "title": "Near-instantaneous Atmospheric Retrievals and Model Comparison with FASTER",
+      "pdf_url": "https://arxiv.org/pdf/2502.18045v2",
+      "summary": "In the era of the James Webb Space Telescope (JWST), the dramatic improvement in the spectra of exoplanetary atmospheres demands a corresponding leap forward in our ability to analyze them: atmospheric retrievals need to be performed on thousands of spectra, applying to each large ensembles of models (that explore atmospheric chemistry, thermal profiles and cloud models) to identify the best one(s). In this limit, traditional Bayesian inference methods such as nested sampling become prohibitively expensive. We introduce FASTER (Fast Amortized Simulation-based Transiting Exoplanet Retrieval), a neural-network based method for performing atmospheric retrieval and Bayesian model comparison at a fraction of the computational cost of classical techniques. We demonstrate that the marginal posterior distributions of all parameters within a model as well as the posterior probabilities of the models we consider match those computed using nested sampling both on mock spectra, and for the real NIRSpec PRISM spectrum of WASP-39b. The true power of the FASTER framework comes from its amortized nature, which allows the trained networks to perform practically instantaneous Bayesian inference and model comparison over ensembles of spectra -- real or simulated -- at minimal additional computational cost. This offers valuable insight into the expected results of model comparison (e.g., distinguishing cloudy from cloud-free and isothermal from non-isothermal models), as well as their dependence on the underlying parameters, which is computationally unfeasible with nested sampling. This approach will constitute as large a leap in spectral analysis as the original retrieval methods based on Markov Chain Monte Carlo have proven to be.",
+      "published": "2025-02-25T10:10:01Z",
+      "comment": "15 pages, 7 figures, 1 table. Accepted by Astrophysical Journal Letters",
+      "primary_category": "astro-ph.EP",
+      "journal_ref": "ApJL 984 L32 (2025)",
+      "doi": "10.3847/2041-8213/adc7aa",
+      "authors": [
+        "Anna Lueber",
+        "Konstantin Karchev",
+        "Chloe Fisher",
+        "Matthias Heim",
+        "Roberto Trotta",
+        "Kevin Heng"
+      ]
+    },
+    {
+      "id": "2311.07255v1",
+      "title": "Spright: a probabilistic mass-density-radius relation for small planets",
+      "pdf_url": "https://arxiv.org/pdf/2311.07255v1",
+      "summary": "We present Spright, a Python package that implements a fast and lightweight mass-density-radius relation for small planets. The relation represents the joint planetary radius and bulk density probability distribution as a mean posterior predictive distribution of an analytical three-component mixture model. The analytical model, in turn, represents the probability for the planetary bulk density as three generalised Student's t-distributions with radius-dependent weights and means based on theoretical composition models. The approach is based on Bayesian inference and aims to overcome the rigidity of simple parametric mass-radius relations and the danger of overfitting of non-parametric mass-radius relations.   The package includes a set of pre-trained and ready-to-use relations based on two M dwarf catalogues, one FGK star catalogue, and two theoretical composition models for water-rich planets. The inference of new models is easy and fast, and the package includes a command line tool that allows for coding-free use of the relation, including the creation of publication-quality plots.   Additionally, we study whether the current mass and radius observations of small exoplanets support the presence of a population of water-rich planets positioned between rocky planets and sub-Neptunes. The study is based on Bayesian model comparison and shows somewhat strong support against the existence of a water-world population around M dwarfs. However, the results of the study depend on the chosen theoretical water-world density model. A more conclusive result requires a larger sample of precisely characterised planets and community consensus on a realistic water world interior structure and atmospheric composition model.",
+      "published": "2023-11-13T11:41:06Z",
+      "comment": "Accepted to MNRAS",
+      "primary_category": "astro-ph.EP",
+      "authors": [
+        "Hannu Parviainen",
+        "Rafael Luque",
+        "Enric Palle"
+      ]
+    },
+    {
+      "id": "2310.03024v2",
+      "title": "AstroCLIP: A Cross-Modal Foundation Model for Galaxies",
+      "pdf_url": "https://arxiv.org/pdf/2310.03024v2",
+      "summary": "We present AstroCLIP, a single, versatile model that can embed both galaxy images and spectra into a shared, physically meaningful latent space. These embeddings can then be used - without any model fine-tuning - for a variety of downstream tasks including (1) accurate in-modality and cross-modality semantic similarity search, (2) photometric redshift estimation, (3) galaxy property estimation from both images and spectra, and (4) morphology classification. Our approach to implementing AstroCLIP consists of two parts. First, we embed galaxy images and spectra separately by pretraining separate transformer-based image and spectrum encoders in self-supervised settings. We then align the encoders using a contrastive loss. We apply our method to spectra from the Dark Energy Spectroscopic Instrument and images from its corresponding Legacy Imaging Survey. Overall, we find remarkable performance on all downstream tasks, even relative to supervised baselines. For example, for a task like photometric redshift prediction, we find similar performance to a specifically-trained ResNet18, and for additional tasks like physical property estimation (stellar mass, age, metallicity, and sSFR), we beat this supervised baseline by 19\\% in terms of $R^2$. We also compare our results to a state-of-the-art self-supervised single-modal model for galaxy images, and find that our approach outperforms this benchmark by roughly a factor of two on photometric redshift estimation and physical property prediction in terms of $R^2$, while remaining roughly in-line in terms of morphology classification. Ultimately, our approach represents the first cross-modal self-supervised model for galaxies, and the first self-supervised transformer-based architectures for galaxy images and spectra.",
+      "published": "2023-10-04T17:59:38Z",
+      "comment": "18 pages, accepted in Monthly Notices of the Royal Astronomical Society, Presented at the NeurIPS 2023 AI4Science Workshop",
+      "primary_category": "astro-ph.IM",
+      "doi": "10.1093/mnras/stae1450",
+      "authors": [
+        "Liam Parker",
+        "Francois Lanusse",
+        "Siavash Golkar",
+        "Leopoldo Sarra",
+        "Miles Cranmer",
+        "Alberto Bietti",
+        "Michael Eickenberg",
+        "Geraud Krawezik",
+        "Michael McCabe",
+        "Ruben Ohana",
+        "Mariel Pettee",
+        "Bruno Regaldo-Saint Blancard",
+        "Tiberiu Tesileanu",
+        "Kyunghyun Cho",
+        "Shirley Ho"
+      ]
+    },
+    {
+      "id": "2308.10615v1",
+      "title": "Beyond 2-D Mass-Radius Relationships: A Nonparametric and Probabilistic Framework for Characterizing Planetary Samples in Higher Dimensions",
+      "pdf_url": "https://arxiv.org/pdf/2308.10615v1",
+      "summary": "Fundamental to our understanding of planetary bulk compositions is the relationship between their masses and radii, two properties that are often not simultaneously known for most exoplanets. However, while many previous studies have modeled the two-dimensional relationship between planetary mass and radii, this approach largely ignores the dependencies on other properties that may have influenced the formation and evolution of the planets. In this work, we extend the existing nonparametric and probabilistic framework of \\texttt{MRExo} to jointly model distributions beyond two dimensions. Our updated framework can now simultaneously model up to four observables, while also incorporating asymmetric measurement uncertainties and upper limits in the data. We showcase the potential of this multi-dimensional approach to three science cases: (i) a 4-dimensional joint fit to planetary mass, radius, insolation, and stellar mass, hinting of changes in planetary bulk density across insolation and stellar mass; (ii) a 3-dimensional fit to the California Kepler Survey sample showing how the planet radius valley evolves across different stellar masses; and (iii) a 2-dimensional fit to a sample of Class-II protoplanetary disks in Lupus while incorporating the upper-limits in dust mass measurements. In addition, we employ bootstrap and Monte-Carlo sampling to quantify the impact of the finite sample size as well as measurement uncertainties on the predicted quantities. We update our existing open-source user-friendly \\texttt{MRExo} \\texttt{Python} package with these changes, which allows users to apply this highly flexible framework to a variety of datasets beyond what we have shown here.",
+      "published": "2023-08-21T10:28:45Z",
+      "comment": "Accepted in ApJ. Updated MRExo package and sample scripts available here: https://github.com/shbhuk/mrexo/tree/v1.0dev. Package will be released on PyPI (pip) along with full documentation upon publication in ApJ",
+      "primary_category": "astro-ph.EP",
+      "authors": [
+        "Shubham Kanodia",
+        "Matthias Y. He",
+        "Eric B. Ford",
+        "Sujit K. Ghosh",
+        "Angie Wolfgang"
+      ]
+    },
+    {
+      "id": "2507.01939v4",
+      "title": "SpecCLIP: Aligning and Translating Spectroscopic Measurements for Stars",
+      "pdf_url": "https://arxiv.org/pdf/2507.01939v4",
+      "summary": "In recent years, large language models (LLMs) have transformed natural language understanding through vast datasets and large-scale parameterization. Inspired by this success, we present SpecCLIP, a foundation model framework that extends LLM-inspired methodologies to stellar spectral analysis. Stellar spectra, akin to structured language, encode rich physical and chemical information about stars. By training foundation models on large-scale spectral datasets, our goal is to learn robust and informative embeddings that support diverse downstream applications. As a proof of concept, SpecCLIP involves pre-training on two spectral types--LAMOST low-resolution and Gaia XP--followed by contrastive alignment using the CLIP (Contrastive Language-Image Pre-training) framework, adapted to associate spectra from different instruments. This alignment is complemented by auxiliary decoders that preserve spectrum-specific information and enable translation (prediction) between spectral types, with the former achieved by maximizing mutual information between embeddings and input spectra. The result is a cross-spectrum framework enabling intrinsic calibration and flexible applications across instruments. We demonstrate that fine-tuning these models on moderate-sized labeled datasets improves adaptability to tasks such as stellar-parameter estimation and chemical-abundance determination. SpecCLIP also enhances the accuracy and precision of parameter estimates benchmarked against external survey data. Additionally, its similarity search and cross-spectrum prediction capabilities offer potential for anomaly detection. Our results suggest that contrastively trained foundation models enriched with spectrum-aware decoders can advance precision stellar spectroscopy. Our code SpecCLIP is publicly available at https://github.com/Xiaosheng-Zhao/SpecCLIP",
+      "published": "2025-07-02T17:49:52Z",
+      "comment": "29 pages, 8 figures, 6 tables. Accepted for publication in ApJ. Comments welcome",
+      "primary_category": "astro-ph.IM",
+      "authors": [
+        "Xiaosheng Zhao",
+        "Yang Huang",
+        "Guirong Xue",
+        "Xiao Kong",
+        "Jifeng Liu",
+        "Xiaoyu Tang",
+        "Timothy C. Beers",
+        "Yuan-Sen Ting",
+        "A-Li Luo"
+      ]
+    },
+    {
+      "id": "2411.08842v1",
+      "title": "AstroM$^3$: A self-supervised multimodal model for astronomy",
+      "pdf_url": "https://arxiv.org/pdf/2411.08842v1",
+      "summary": "While machine-learned models are now routinely employed to facilitate astronomical inquiry, model inputs tend to be limited to a primary data source (namely images or time series) and, in the more advanced approaches, some metadata. Yet with the growing use of wide-field, multiplexed observational resources, individual sources of interest often have a broad range of observational modes available. Here we construct an astronomical multimodal dataset and propose AstroM$^3$, a self-supervised pre-training approach that enables a model to learn from multiple modalities simultaneously. Specifically, we extend the CLIP (Contrastive Language-Image Pretraining) model to a trimodal setting, allowing the integration of time-series photometry data, spectra, and astrophysical metadata. In a fine-tuning supervised setting, our results demonstrate that CLIP pre-training improves classification performance for time-series photometry, where accuracy increases from 84.6% to 91.5%. Furthermore, CLIP boosts classification accuracy by up to 12.6% when the availability of labeled data is limited, showing the effectiveness of leveraging larger corpora of unlabeled data. In addition to fine-tuned classification, we can use the trained model in other downstream tasks that are not explicitly contemplated during the construction of the self-supervised model. In particular we show the efficacy of using the learned embeddings for misclassifications identification, similarity search, and anomaly detection. One surprising highlight is the \"rediscovery\" of Mira subtypes and two Rotational variable subclasses using manifold learning and dimension reduction algorithm. To our knowledge this is the first construction of an $n>2$ mode model in astronomy. Extensions to $n>3$ modes is naturally anticipated with this approach.",
+      "published": "2024-11-13T18:20:29Z",
+      "primary_category": "astro-ph.IM",
+      "authors": [
+        "Mariia Rizhko",
+        "Joshua S. Bloom"
+      ]
+    }
+  ]
+}
